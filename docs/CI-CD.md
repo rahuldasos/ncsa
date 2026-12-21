@@ -2,6 +2,8 @@
 
 Workflow: `.github/workflows/ci-cd.yml`.
 
+For the supplied `/home2/uccgedlh/public_html` hosting path, follow the [server commands and cPanel setup guide](CPANEL-SETUP.md).
+
 ## What runs
 
 - Pull requests to `main`, pushes to `main`, and manual runs: upload/data tracking guard, PHP syntax, deployment preservation tests, the isolated SQLite application suite, frontend build and view compilation. Generated static assets must match the committed build so later deployments keep a clean checkout; run `npm ci` and `npm run build` and commit changed design bundles when updating frontend source.
