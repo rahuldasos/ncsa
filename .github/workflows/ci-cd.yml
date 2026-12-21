@@ -1,0 +1,120 @@
+name: NCSA CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test and build
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    env:
+      APP_ENV: testing
+      APP_URL: http://localhost
+      DB_CONNECTION: sqlite
+      DB_DATABASE: ':memory:'
+      SESSION_DRIVER: array
+      SESSION_PATH: /
+      CACHE_DRIVER: array
+      MAIL_MAILER: array
+      QUEUE_CONNECTION: sync
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
+        with:
+          php-version: '8.0'
+          extensions: mbstring, intl, pdo_sqlite, sqlite3, pdo_mysql, gd, dom, xml, curl, fileinfo, zip, bcmath
+          tools: composer:v2
+          coverage: none
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Reject tracked uploads, runtime data and secrets
+        run: node tools/check-repository-data.mjs
+      - name: Install locked dependencies
+        run: |
+          cp .env.example .env
+          composer install --prefer-dist --no-interaction --no-progress
+          php artisan key:generate --force
+          npm ci --no-audit --no-fund
+      - name: Check PHP and deployment scripts
+        run: |
+          find app config database routes tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+          php -l tools/deployment-db-backup.php
+          bash -n tools/deploy-production.sh
+          bash tests/Deployment/deploy-smoke.sh
+      - name: Test isolated application
+        run: vendor/bin/phpunit --log-junit storage/test-results.xml
+      - name: Build frontend and compile views
+        run: |
+          npm run build
+          php artisan view:cache
+          # Deploying identical tracked assets keeps later fast-forward updates clean.
+          git diff --exit-code -- public/assets resources/data/calling-codes.json
+      - name: Package static design assets only
+        run: tar --exclude='public/assets/uploads' -czf /tmp/ncsa-assets.tar.gz public/assets resources/data/calling-codes.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ncsa-assets-${{ github.sha }}
+          path: /tmp/ncsa-assets.tar.gz
+          retention-days: 7
+          if-no-files-found: error
+
+  deploy:
+    name: Deploy production
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    environment: production
+    concurrency:
+      group: ncsa-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: ncsa-assets-${{ github.sha }}
+          path: build-artifact
+      - name: Deploy tested commit over verified SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PORT: ${{ vars.DEPLOY_PORT || '22' }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+          COMMIT_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          umask 077
+          [[ "$DEPLOY_HOST" =~ ^[A-Za-z0-9][A-Za-z0-9.-]*$ ]]
+          [[ "$DEPLOY_USER" =~ ^[A-Za-z_][A-Za-z0-9_-]*$ ]]
+          [[ "$DEPLOY_PORT" =~ ^[0-9]{1,5}$ ]]
+          [[ "$DEPLOY_PATH" =~ ^/[A-Za-z0-9_./-]+$ && "$DEPLOY_PATH" != / ]]
+          [[ "$DEPLOY_URL" =~ ^https://[A-Za-z0-9][A-Za-z0-9./:_-]*$ ]]
+          [[ -n "$SSH_PRIVATE_KEY" && -n "$SSH_KNOWN_HOSTS" ]]
+          mkdir -p "$HOME/.ssh"
+          printf '%s\n' "$SSH_PRIVATE_KEY" > "$HOME/.ssh/ncsa_deploy"
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 600 "$HOME/.ssh/ncsa_deploy" "$HOME/.ssh/known_hosts"
+          remote_archive=".ncsa-assets-${COMMIT_SHA}-${GITHUB_RUN_ID}.tar.gz"
+          ssh_opts=(-i "$HOME/.ssh/ncsa_deploy" -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=20)
+          trap 'rm -f "$HOME/.ssh/ncsa_deploy"' EXIT
+          scp "${ssh_opts[@]}" -P "$DEPLOY_PORT" build-artifact/ncsa-assets.tar.gz "$DEPLOY_USER@$DEPLOY_HOST:$remote_archive"
+          ssh "${ssh_opts[@]}" -p "$DEPLOY_PORT" "$DEPLOY_USER@$DEPLOY_HOST" \
+            "bash -s -- '$COMMIT_SHA' '$DEPLOY_PATH' '$remote_archive' '$DEPLOY_URL'" < tools/deploy-production.sh

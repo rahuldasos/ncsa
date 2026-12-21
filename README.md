@@ -37,6 +37,10 @@ Manage branding, public content, courses, subjects, questions, staff permissions
 
 Run `php artisan schedule:run` from a scheduler every minute to process scheduled work, including queued email delivery.
 
+## Automated CI/CD
+
+GitHub Actions runs tests and builds on pull requests and pushes to `main`. Production SSH deployment is available after configuring the server connection secrets and enabling `DEPLOY_ENABLED=true`. See [CI/CD setup and data-preserving deployment](docs/CI-CD.md) for the exact settings, prerequisites, backup behavior and failure recovery. Deployment never seeds or resets the live database.
+
 ## Repository contents
 
 Source code, migrations, seed data, dependency lockfiles, public design assets, and compiled frontend bundles are included. Local `.env` files, database dumps, uploaded media, student documents, runtime caches/logs, dependencies, and ZIP archives are excluded. Back up databases and uploaded/private files separately.
