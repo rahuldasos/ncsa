@@ -1,0 +1,186 @@
+.public-site {
+    font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+}
+.public-site .wrap { width: min(1400px, calc(100% - 64px)); }
+.public-site :is(h1, h2, h3, h4) { font-family: Manrope, "Segoe UI", sans-serif; }
+.public-site :is(.button, .course-contact-card a) {
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    padding: 13px 22px;
+    box-shadow: 0 5px 18px #00000014;
+    transition: background .18s ease, border-color .18s ease;
+}
+
+/* The capsule stays open beneath the navigation for the existing dropdowns. */
+.public-site .site-header { padding: 0px 0 10px; background: #173755; border: 0; box-shadow: none; }
+.public-site .header-topbar { font-size: 14px; }
+.public-site .header-topbar-inner { padding-block: 1px 1px; }
+.public-site .header-topbar-inner > strong { font-weight: 500; }
+.public-site .header-topbar-contact { gap: 2px; }
+.public-site .header-topbar-social { width: 26px; height: 26px; }
+.public-site .site-header .nav-bar {
+    min-height: 86px;
+    padding: 0px 18px 0 0;
+    column-gap: 18px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, .78);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 12px 35px #0b23470d;
+}
+.public-site .site-header .brand { display: block; padding: 5px 12px; border-radius: 999px; }
+.public-site .site-header .brand img { width: 260px; height: auto; padding: 0; object-position: center; }
+.public-site .site-header .main-nav {
+    align-items: stretch;
+    gap: clamp(7px, .8vw, 14px);
+    font-size: clamp(11px, .95vw, 14px);
+    font-weight: 500;
+}
+.public-site .site-header .main-nav > a,
+.public-site .site-header .main-nav > .nav-dropdown > button { min-height: 62px; }
+.public-site .site-header .nav-actions { gap: 7px; padding: 0; }
+.public-site .site-header .nav-actions .button { min-height: 46px; padding: 10px 15px; font-size: 12px; }
+.public-site .site-header .dropdown-panel {
+    padding: 10px;
+
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 18px 42px #020e1e66;
+}
+.public-site .site-header .course-menu { padding: 0; }
+
+.public-site .home-hero-slides {
+    width: 100%;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+.public-site .home-announcement { border-block: 1px solid var(--line); }
+.public-site .home-section,
+.public-site .course-grid-section { margin-block: clamp(32px, 4vw, 58px); }
+.public-site .home-affiliations > h2 { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+.public-site .home-affiliation-badge { box-shadow: 0 0 0 1px #88c8d529, 0 12px 30px #00000026; }
+.public-site .home-information { gap: 20px; }
+.public-site :is(.home-information-panel, .benefit-card, .faq-item, .entry-card, .article-sidebar,
+    .catalogue-toolbar, .course-enrollment-card, .contact-form, .verification-form, .category-card, .empty-state) {
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+}
+.public-site .home-information-panel { padding: 24px; }
+.public-site :is(.home-section > h2, .course-grid-section > h2, .home-information-panel h2, .home-strip-heading h2) {
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.public-site .home-scroll-controls button { border-radius: 50%; }
+.public-site .home-categories { border-block: 1px solid var(--line); padding-block: 34px; }
+.public-site .home-category-track .category-card { padding: 7px 7px 14px; }
+.public-site .home-category-track .category-card > div { border-radius: 14px; overflow: hidden; }
+.public-site .home-category-track .category-card h3 { margin: 12px 8px 2px; }
+.public-site .course-card { padding: 8px; }
+.public-site .course-card:hover { box-shadow: 0 18px 36px #020e1855; }
+.public-site .course-card .course-card-body { padding: 14px 10px 10px; }
+.public-site .course-price,
+.public-site .compact-course-grid .course-price { border: 1px solid var(--line); font-weight: 600; }
+.public-site .course-contact-card { padding: 30px; border-radius: 24px; border: 1px solid var(--line); }
+.public-site .page-hero { border-bottom: 1px solid #79a5bc26; }
+.public-site :is(.subject-preview details, .enrollment-notice, .notice-panel, .contact-note) {
+    border-radius: 14px;
+}
+.public-site :is(input, textarea)::placeholder { opacity: 1; }
+.public-site :is(.contact-form, .verification-form) :is(input, select, textarea),
+.public-site .catalogue-toolbar :is(input, select) { border-radius: 10px; }
+.public-site .searchable-select .ts-control { border-radius: 10px; }
+.public-site .verification-option { border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); }
+.public-site .pagination > :is(a, span) { min-width: 40px; border-radius: 999px; }
+.public-site .site-footer { margin-top: 54px; border-top: 1px solid var(--line); }
+.public-site .site-footer .footer-logo { width: 260px; height: auto; padding: 10px; border-radius: 14px; }
+.public-site .registered-address { white-space: pre-line; }
+.public-site .site-footer .footer-socials a { border: 1px solid var(--line); }
+
+.public-site .home-guidance {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+    padding-block: 8px;
+}
+.public-site .home-guidance-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+    padding: clamp(22px, 3vw, 36px);
+    border: 1px solid var(--navy);
+    border-radius: 20px;
+    color: #fff;
+    background: var(--navy);
+    box-shadow: 0 12px 30px #12364a0b;
+}
+.public-site .home-guidance-copy .eyebrow { margin-bottom: 10px; }
+.public-site .home-guidance-copy :is(h2, p, .eyebrow, .check-list li) { color: #fff; }
+.public-site .home-guidance-copy h2 { max-width: 460px; margin-bottom: 14px; font-size: clamp(24px, 2.3vw, 32px); line-height: 1.2; }
+.public-site .home-guidance-copy p { margin-bottom: 12px; font-size: 14px; }
+.public-site .home-guidance-copy .check-list { margin-block: 6px 12px; }
+.public-site .home-guidance-copy .check-list li { margin-block: 9px; font-size: 14px; }
+.public-site .home-guidance-copy .button { align-self: flex-start; background: #fff; color: var(--navy); border-color: #fff; }
+.public-site .home-guidance-copy .button:hover { background: #edf3f7; }
+.public-site .home-guidance .contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+    min-width: 0;
+    padding: 24px;
+}
+.public-site .home-guidance .contact-form > :not(label),
+.public-site .home-guidance .contact-form > label:has(textarea) { grid-column: 1 / -1; }
+.public-site .home-guidance .contact-form h2 { margin: 0; font-size: 24px; }
+.public-site .home-guidance .contact-form > p { margin: 0; }
+.public-site .home-guidance .contact-form label { min-width: 0; margin-bottom: 0; font-size: 12px; }
+.public-site .home-guidance .contact-form .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.public-site .home-guidance .contact-form input[type="email"],
+.public-site .home-guidance .contact-form .searchable-select .ts-control { min-height: 54px; }
+.public-site .home-guidance .contact-form .searchable-select { margin-top: 7px; }
+.public-site .home-guidance .contact-form .searchable-select .ts-control { padding-block: 12px; font-size: 16px; }
+.public-site .home-guidance .contact-form textarea { height: 82px; min-height: 82px; resize: vertical; }
+.public-site .home-guidance .contact-form .form-note { font-size: 11px; }
+.public-site .home-guidance .contact-form > button { justify-self: start; }
+@media (max-width: 760px) {
+    .public-site .home-guidance { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 8px; }
+    .public-site .home-guidance .contact-form { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+    .public-site .home-guidance .contact-form { padding: 20px; }
+    .public-site .home-guidance .contact-form .form-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+
+@media (max-width: 1000px) {
+    .public-site .site-header .nav-bar { border-radius: 28px; grid-template-columns: minmax(0, 1fr) auto auto; gap: 12px; }
+    .public-site .site-header .main-nav { padding: 12px 0 4px; font-size: 15px; max-height: 65dvh; }
+    .public-site .site-header .main-nav > a,
+    .public-site .site-header .main-nav > .nav-dropdown > button { min-height: 46px; }
+    .public-site .site-header .nav-dropdown { display: block; }
+    .public-site .site-header .dropdown-panel { margin: 6px 0; box-shadow: none; }
+    .public-site .site-header .brand { justify-self: start; }
+    .public-site .site-header .nav-actions .button { min-height: 42px; }
+}
+@media (max-width: 680px) {
+    .public-site .wrap { width: calc(100% - 32px); }
+    .public-site .home-affiliations > h2 { font-size: 16px; }
+    .public-site .home-hero-slides img { aspect-ratio: 5 / 4; height: auto; }
+    .public-site .home-hero-slides [data-hero-position] { display: none; }
+    .public-site .course-grid { gap: 20px; }
+    .public-site .site-header .nav-bar { gap: 8px; border-radius: 24px; }
+    .public-site .site-header .brand { padding: 4px 8px; }
+    .public-site .site-header .nav-actions .button { padding: 9px 12px; }
+    .public-site .site-header .mobile-toggle { width: 34px; margin: 0; }
+    .public-site .home-information-panel { padding: 20px; }
+    .public-site .home-categories { padding-block: 26px; }
+    .public-site .course-contact-card { padding: 24px; }
+    .public-site .site-footer { margin-top: 36px; }
+}

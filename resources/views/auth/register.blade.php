@@ -1,0 +1,40 @@
+@extends('layouts.public')
+@section('title', 'Student registration')
+@php($seo = ['robots' => 'noindex,nofollow'])
+
+@push('head')
+<link rel="stylesheet" href="{{ asset('assets/registration.css').'?v='.filemtime(public_path('assets/registration.css')) }}">
+@endpush
+
+@section('content')
+<div class="admission-page">
+    <section class="page-hero admission-hero">
+        <div class="wrap">
+            <div class="breadcrumb"><a href="{{ url('/') }}">Home</a><span>/</span> Student registration</div>
+            <div class="admission-intro">
+                <div>
+                    <span class="eyebrow">STUDENT ADMISSION</span>
+                    <h1>Student registration</h1>
+                    <p>Choose a course and create your student account. You can pay now or later from your dashboard.</p>
+                </div>
+                <a class="admission-signin" href="{{ url('login').($selectedCourse ? '?course_id='.$selectedCourse->id : '') }}">Already registered? <strong>Sign in →</strong></a>
+            </div>
+        </div>
+    </section>
+    <div class="wrap admission-content">
+        <p class="admission-required">Fields marked with * are required.</p>
+        <form class="admission-form" method="post" action="{{ url('student') }}" enctype="multipart/form-data">
+            @csrf
+<section class="admission-panel"><div class="admission-panel-heading"><h2><span aria-hidden="true">01</span> Academic details</h2></div><div class="admission-panel-body"><div class="form-grid"><div class="form-group"><label for="registration-institution">Institution</label><input id="registration-institution" value="{{ setting('company_name','National Council of Skill Academy') }}" readonly></div><div class="form-group"><label for="course_id">Choose your course *</label><select name="course_id" id="course_id" required><option value="">Select a course</option>@foreach($courses as $course)<option value="{{ $course->id }}" data-fee-inr="{{ $course->formattedFee('INR') }}" data-fee-usd="{{ $course->formattedFee('USD') }}" @selected((string) old('course_id',$selectedCourse->id ?? '') === (string) $course->id)>{{ $course->name }} ({{ $course->code }}){{ !$course->enrollment_enabled ? ' — Admissions being prepared' : '' }}</option>@endforeach</select><p class="text-small" data-registration-fee hidden aria-live="polite">Fee: <strong data-fee-amount></strong></p></div></div></div></section>
+<section class="admission-panel"><div class="admission-panel-heading"><h2><span aria-hidden="true">02</span> Personal details</h2></div><div class="admission-panel-body"><p class="section-caption">Use your name and date of birth exactly as they should appear on your academic documents.</p><div class="form-grid three">@foreach(['name'=>'Student name','father_name'=>"Father’s name",'mother_name'=>"Mother’s name"] as $field=>$label)<div class="form-group"><label for="registration-{{ $field }}">{{ $label }} *</label><input id="registration-{{ $field }}" name="{{ $field }}" value="{{ old($field) }}" maxlength="150" required></div>@endforeach<div class="form-group"><label for="registration-gender">Gender *</label><select id="registration-gender" name="gender" required><option value="">Select gender</option>@foreach(['Male','Female','Others'] as $gender)<option @selected(old('gender')===$gender)>{{ $gender }}</option>@endforeach</select></div><div class="form-group"><label for="registration-dob">Date of birth *</label><input type="date" id="registration-dob" name="dob" value="{{ old('dob') }}" max="{{ date('Y-m-d') }}" required></div><div class="form-group"><label for="registration-country">Country *</label>@php($countryOptions = class_exists('ResourceBundle') ? ResourceBundle::create('en', 'ICUDATA-region')->get('Countries') : ['IN'=>'India','US'=>'United States','GB'=>'United Kingdom','NP'=>'Nepal','BD'=>'Bangladesh','AE'=>'United Arab Emirates','CA'=>'Canada','AU'=>'Australia'])<select id="registration-country" name="country" required data-country-select>@foreach($countryOptions as $code=>$name)@if(strlen($code)===2 && !in_array($code,['EU','UN','ZZ','QO','XA','XB']))<option value="{{ $code }}" data-code="{{ \App\Support\CallingCodes::all()[$code]['code'] ?? '' }}" @selected(old('country','IN')===$code)>{{ $name }}</option>@endif
+@endforeach</select></div><div class="form-group full"><label for="registration-address">Complete postal address *</label><textarea id="registration-address" name="address" required maxlength="1500" placeholder="Street / village, city, district and complete postal address">{{ old('address') }}</textarea></div><div class="form-group"><label for="registration-district">District / city</label><input id="registration-district" name="district" value="{{ old('district') }}" maxlength="100"></div>@include('auth.partials.registration-state')<div class="form-group"><label for="registration-postal_code">PIN / postal code</label><input id="registration-postal_code" name="postal_code" value="{{ old('postal_code') }}" maxlength="30"></div>@include('auth.partials.calling-code')<div class="form-group"><label for="registration-mobile">Mobile number *</label><input id="registration-mobile" name="mobile" value="{{ old('mobile') }}" inputmode="tel" maxlength="15" required placeholder="Without country code"><small class="muted">Your username is this number without the calling code.</small></div><div class="form-group"><label for="registration-email">Email address *</label><input type="email" id="registration-email" name="email" value="{{ old('email') }}" autocomplete="email" required maxlength="255"><small class="muted">Credentials and course documents are sent here.</small></div></div></div></section>
+<section class="admission-panel"><div class="admission-panel-heading"><h2><span aria-hidden="true">03</span> Qualification and documents</h2></div><div class="admission-panel-body"><div class="form-grid three"><div class="form-group full"><label for="registration-qualification">Educational qualification</label><input id="registration-qualification" name="qualification" value="{{ old('qualification') }}" maxlength="255" placeholder="Your highest completed qualification"></div><div class="form-group"><label for="registration-photo">Passport photograph</label><input type="file" id="registration-photo" name="photo" accept="image/jpeg,image/png"><small class="muted">Clear JPG or PNG photograph, up to 2 MB.</small></div><div class="form-group"><label for="registration-signature">Signature</label><input type="file" id="registration-signature" name="signature" accept="image/jpeg,image/png"><small class="muted">Signature on a plain white background.</small></div><div class="form-group"><label for="registration-qualification_document">Qualification document</label><input type="file" id="registration-qualification_document" name="qualification_document" accept="application/pdf,image/jpeg,image/png"><small class="muted">PDF or image of your qualification, up to 5 MB.</small></div></div></div></section>
+<section class="admission-panel"><div class="admission-panel-body"><label class="check-line"><input type="checkbox" name="terms" value="1" required @checked(old('terms'))><span>I confirm that my details are accurate and agree to the <a href="{{ url('terms-and-conditions') }}" target="_blank" rel="noopener">terms and conditions</a> and <a href="{{ url('privacy-policy') }}" target="_blank" rel="noopener">privacy policy</a>.</span></label><div class="form-actions"><button class="button button-gold" type="submit">Create account & continue →</button><a class="button button-outline" href="{{ url('courses') }}">Browse courses</a></div><p class="text-small muted">Your initial password will appear once after registration and will also be emailed to you. Keep it private.</p></div></section></form>
+    </div>
+</div>
+@endsection
+
+@push('scripts')
+<script defer src="{{ asset('assets/course-fees.js').'?v='.filemtime(public_path('assets/course-fees.js')) }}"></script>
+<script src="{{ asset('assets/student.js').'?v='.filemtime(public_path('assets/student.js')) }}" defer></script>
+@endpush

@@ -1,0 +1,74 @@
+.floating-call {
+    position: fixed;
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 30;
+    display: grid;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    border-radius: 50%;
+    background: #08736f;
+    color: #fff;
+    box-shadow: 0 4px 14px #163b4a40;
+}
+
+.floating-call:hover,
+.floating-call:focus-visible {
+    background: #055b58;
+    color: #fff;
+}
+
+.floating-call:focus-visible {
+    outline: 3px solid #142f45;
+    outline-offset: 3px;
+}
+
+.floating-call > svg {
+    animation: floating-call-ring 14s ease-in-out 2s infinite;
+}
+
+.floating-call-tooltip {
+    position: absolute;
+    right: calc(100% + 12px);
+    bottom: 50%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #142f45;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(50%);
+    animation: floating-call-tip 5s ease-in-out 2s 1;
+}
+
+.floating-call-tooltip::after {
+    content: "";
+    position: absolute;
+    right: -4px;
+    top: calc(50% - 4px);
+    width: 8px;
+    height: 8px;
+    background: inherit;
+    transform: rotate(45deg);
+}
+
+@keyframes floating-call-ring {
+    0%, 8%, 100% { transform: rotate(0); }
+    2%, 6% { transform: rotate(14deg); }
+    4% { transform: rotate(-14deg); }
+}
+
+@keyframes floating-call-tip {
+    0%, 100% { opacity: 0; }
+    8%, 80% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-call > svg { animation: none; }
+    .floating-call-tooltip { animation-timing-function: step-end; }
+}

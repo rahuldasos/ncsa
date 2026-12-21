@@ -1,0 +1,54 @@
+.admin-classic .rich-editor { border: 1px solid #9bb0c2; background: #fff; min-width: 0; }
+.admin-classic .rich-editor [hidden] { display: none !important; }
+.admin-classic .rich-modes { display: flex; gap: 4px; padding: 6px 8px; background: #edf2f6; border-bottom: 1px solid #bdcbd6; }
+.admin-classic .rich-modes button, .admin-classic .rich-toolbar button { font: inherit; font-size: 14px; line-height: 1.4; border: 1px solid #b4c3cf; border-radius: 3px; padding: 5px 10px; background: #fff; color: #234567; }
+.admin-classic .rich-modes button[aria-pressed="true"] { background: #234567; border-color: #234567; color: #fff; font-weight: 700; }
+.admin-classic .rich-toolbar { display: flex; flex-wrap: wrap; gap: 4px; padding: 7px 8px; border-bottom: 1px solid #bdcbd6; background: #f8fafb; }
+.admin-classic .rich-toolbar button:hover, .admin-classic .rich-modes button[aria-pressed="false"]:hover { background: #e7eff5; border-color: #6a8ba5; }
+.admin-classic .rich-toolbar button { display: grid; place-items: center; width: 36px; height: 34px; padding: 0; }
+.admin-classic .rich-toolbar svg { width: 18px; height: 18px; }
+.admin-classic .rich-format-menu { position: relative; }
+.admin-classic .rich-format-menu summary { display: flex; align-items: center; justify-content: center; gap: 4px; width: 46px; height: 34px; border: 1px solid #b4c3cf; border-radius: 3px; background: #fff; color: #234567; cursor: pointer; list-style: none; }
+.admin-classic .rich-format-menu summary::-webkit-details-marker { display: none; }
+.admin-classic .rich-format-menu summary::after { content: ""; width: 5px; height: 5px; border: solid currentColor; border-width: 0 1px 1px 0; transform: translateY(-2px) rotate(45deg); }
+.admin-classic .rich-format-menu summary:hover, .admin-classic .rich-format-menu[open] summary { background: #e7eff5; border-color: #6a8ba5; }
+.admin-classic .rich-format-options { position: absolute; z-index: 2; top: calc(100% + 4px); left: 0; min-width: 142px; padding: 4px; background: #fff; border: 1px solid #b4c3cf; border-radius: 3px; box-shadow: 0 4px 12px #172b3c26; }
+.admin-classic .rich-format-options button { display: block; width: 100%; height: auto; padding: 6px 9px; border-color: transparent; text-align: left; white-space: nowrap; }
+.admin-classic .rich-format-options button:disabled { opacity: .45; cursor: default; }
+.admin-classic .rich-table-dimensions { width: 190px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 4px; }
+.admin-classic .rich-table-dimensions label { min-width: 0; margin: 0; }
+.admin-classic .rich-table-dimensions input { width: 100%; padding: 5px 8px; }
+.admin-classic .rich-table-dimensions button, .admin-classic .rich-table-error { grid-column: 1 / -1; }
+.admin-classic .rich-table-error { color: #9d2626; }
+.admin-classic .rich-table-error:empty { display: none; }
+.admin-classic .rich-visual { overflow-x: auto; }
+.admin-classic .rich-visual .tiptap { min-height: 270px; padding: 14px; font: 16px/1.65 Arial, Helvetica, sans-serif; color: #172b3c; overflow-wrap: anywhere; }
+.admin-classic .rich-visual .tiptap:focus { outline: 2px solid #6589a7; outline-offset: -2px; }
+.admin-classic .rich-visual .tiptap > :first-child { margin-top: 0; }
+.admin-classic .rich-visual .tiptap > :last-child { margin-bottom: 0; }
+.admin-classic .rich-visual .tiptap p { margin: 0 0 12px; }
+.admin-classic .rich-visual .tiptap h2 { font: 700 24px/1.3 Arial, Helvetica, sans-serif; margin: 20px 0 10px; }
+.admin-classic .rich-visual .tiptap ul, .admin-classic .rich-visual .tiptap ol { padding-left: 26px; }
+.admin-classic .rich-visual .tiptap table { border-collapse: collapse; width: 100%; margin: 12px 0; table-layout: fixed; }
+.admin-classic .rich-visual .tiptap th, .admin-classic .rich-visual .tiptap td { border: 1px solid #9bb0c2; padding: 8px; vertical-align: top; position: relative; }
+.admin-classic .rich-visual .tiptap th { background: #edf2f6; font-weight: 700; }
+.admin-classic .rich-visual .tiptap .selectedCell { background: #dbeaf5; }
+.admin-classic .rich-visual .tiptap img { max-width: 100%; height: auto; }
+.admin-classic .rich-visual .tiptap blockquote { border-left: 3px solid #9bb0c2; margin-left: 0; padding-left: 16px; }
+.admin-classic .rich-visual .tiptap pre { background: #f1f5f8; padding: 12px; white-space: pre-wrap; }
+.admin-classic textarea.rich-source { display: block; width: 100%; min-height: 310px; margin: 0; padding: 14px; border: 0; border-radius: 0; box-shadow: none; resize: vertical; font: 15px/1.65 Consolas, "Courier New", monospace; color: #172b3c; background: #fff; tab-size: 2; }
+.admin-classic .course-visual-frame { display: block; width: 100%; height: 460px; border: 0; resize: vertical; }
+.admin-classic .course-html-toolbar > button { width: 36px; padding: 0; }
+
+/* Course and subject controls fill the available width and wrap naturally. */
+.admin-classic .course-html-toolbar{flex-direction:column;align-items:stretch;gap:0;padding:0}
+.admin-classic .course-toolbar-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:7px 8px;border-bottom:1px solid #dce4eb}
+.admin-classic .course-toolbar-row:last-child{border-bottom:0}
+.admin-classic .course-toolbar-select,.admin-classic .course-toolbar-color{margin:0;display:inline-flex;position:relative;align-items:center;flex:0 0 auto}
+.admin-classic .course-toolbar-select select{height:34px;min-height:34px;width:auto;max-width:155px;padding:4px 24px 4px 7px;margin:0;font:13px/1.4 Arial,sans-serif;border:1px solid #b4c3cf;border-radius:3px;background:#fff;color:#234567;box-shadow:none}
+.admin-classic .course-toolbar-color{justify-content:center;width:36px;height:34px;padding:0;border:1px solid #b4c3cf;border-radius:3px;background:#fff;color:#234567;cursor:pointer}
+.admin-classic .course-toolbar-color input[type=color]{position:absolute;inset:0;width:100%;height:100%;min-height:0;padding:0;margin:0;opacity:0;cursor:pointer}
+.admin-classic .course-toolbar-color:focus-within{outline:2px solid #6589a7;outline-offset:2px}
+.admin-classic .course-html-toolbar .rich-format-options{z-index:20}
+.admin-classic .course-html-toolbar button[aria-pressed=true]{background:#dbeaf5;border-color:#6589a7}
+@media(max-width:680px){.admin-classic .course-toolbar-row{gap:3px;padding:6px}.admin-classic .course-toolbar-select select{max-width:130px}}

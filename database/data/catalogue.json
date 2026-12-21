@@ -1,0 +1,4524 @@
+{
+  "categories": [
+    {
+      "name": "Job Oriented",
+      "slug": "job-oriented",
+      "sort_order": 0
+    },
+    {
+      "name": "Paramedical",
+      "slug": "paramedical",
+      "sort_order": 1
+    },
+    {
+      "name": "Computer",
+      "slug": "computer",
+      "sort_order": 2
+    },
+    {
+      "name": "Electrical",
+      "slug": "electrical",
+      "sort_order": 3
+    },
+    {
+      "name": "Mechanical",
+      "slug": "mechanical",
+      "sort_order": 4
+    },
+    {
+      "name": "Civil",
+      "slug": "civil",
+      "sort_order": 5
+    },
+    {
+      "name": "Tailoring",
+      "slug": "tailoring",
+      "sort_order": 6
+    },
+    {
+      "name": "Beautician",
+      "slug": "beautician",
+      "sort_order": 7
+    },
+    {
+      "name": "Hotel Management",
+      "slug": "hotel-management",
+      "sort_order": 8
+    },
+    {
+      "name": "Retail Management",
+      "slug": "retail-management",
+      "sort_order": 9
+    },
+    {
+      "name": "Homeopathy",
+      "slug": "homeopathy",
+      "sort_order": 10
+    },
+    {
+      "name": "Ayurvedic",
+      "slug": "ayurvedic",
+      "sort_order": 11
+    },
+    {
+      "name": "Dance",
+      "slug": "dance",
+      "sort_order": 12
+    },
+    {
+      "name": "Yoga",
+      "slug": "yoga",
+      "sort_order": 13
+    },
+    {
+      "name": "Teacher Training",
+      "slug": "teacher-training",
+      "sort_order": 14
+    },
+    {
+      "name": "Board of Open Schooling and Skill Education (BOSSE)",
+      "slug": "bosse",
+      "sort_order": 15
+    },
+    {
+      "name": "Short Term Skill Courses",
+      "slug": "short-term-skills",
+      "sort_order": 16
+    }
+  ],
+  "courses": [
+    {
+      "id": 7,
+      "name": "Certificate In Mobile Phone Hardware Repair Technician (CMPHRT)",
+      "slug": "certificate-in-mobile-phone-hardware-repair-technician-cmphrt-7",
+      "code": "NCSA-0007",
+      "source_id": 7,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 8000.0,
+      "price_usd": 165.0
+    },
+    {
+      "id": 9,
+      "name": "Diploma In Mobile Phone Hardware Repair Technician (DMPHRT)",
+      "slug": "diploma-in-mobile-phone-hardware-repair-technician-dmphrt-9",
+      "code": "NCSA-0009",
+      "source_id": 9,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 10,
+      "name": "Certificate In LED Light Repair Technician (CLLRT)",
+      "slug": "certificate-in-led-light-repair-technician-cllrt-10",
+      "code": "NCSA-0010",
+      "source_id": 10,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "3 MONTHS/135 HOURS",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 11,
+      "name": "Diploma In LED Light Repair Technician (DLLRT)",
+      "slug": "diploma-in-led-light-repair-technician-dllrt-11",
+      "code": "NCSA-0011",
+      "source_id": 11,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 12,
+      "name": "Certificate In CCTV Installation Technician (CCIT)",
+      "slug": "certificate-in-cctv-installation-technician-ccit-12",
+      "code": "NCSA-0012",
+      "source_id": 12,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS / 270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 13,
+      "name": "Diploma In CCTV Installation Technician (DCIT)",
+      "slug": "diploma-in-cctv-installation-technician-dcit-13",
+      "code": "NCSA-0013",
+      "source_id": 13,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 14,
+      "name": "Certificate In Event Management (CEM)",
+      "slug": "certificate-in-event-management-cem-14",
+      "code": "NCSA-0014",
+      "source_id": 14,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 15,
+      "name": "Diploma In Event Management (DEM)",
+      "slug": "diploma-in-event-management-dem-15",
+      "code": "NCSA-0015",
+      "source_id": 15,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 17,
+      "name": "Certificate In Human Resource Officer (CHRO)",
+      "slug": "certificate-in-human-resource-officer-chro-17",
+      "code": "NCSA-0017",
+      "source_id": 17,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 18,
+      "name": "Diploma In Human Resource Officer (DHRO)",
+      "slug": "diploma-in-human-resource-officer-dhro-18",
+      "code": "NCSA-0018",
+      "source_id": 18,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 19,
+      "name": "Certificate In Marketing Management (CMM)",
+      "slug": "certificate-in-marketing-management-cmm-19",
+      "code": "NCSA-0019",
+      "source_id": 19,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 20,
+      "name": "Diploma In Marketing Management (DMM)",
+      "slug": "diploma-in-marketing-management-dmm-20",
+      "code": "NCSA-0020",
+      "source_id": 20,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 21,
+      "name": "Certificate In Customer Care Executive (CCCE)",
+      "slug": "certificate-in-customer-care-executive-ccce-21",
+      "code": "NCSA-0021",
+      "source_id": 21,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 22,
+      "name": "Diploma In Customer Care Executive (DCCE)",
+      "slug": "diploma-in-customer-care-executive-dcce-22",
+      "code": "NCSA-0022",
+      "source_id": 22,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 23,
+      "name": "Certificate In Carpentry (CC)",
+      "slug": "certificate-in-carpentry-cc-23",
+      "code": "NCSA-0023",
+      "source_id": 23,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 24,
+      "name": "Diploma In Carpentry (DC)",
+      "slug": "diploma-in-carpentry-dc-24",
+      "code": "NCSA-0024",
+      "source_id": 24,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 25,
+      "name": "Certificate In Carpentry & Wood Training (CCWT)",
+      "slug": "certificate-in-carpentry-wood-training-ccwt-25",
+      "code": "NCSA-0025",
+      "source_id": 25,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 26,
+      "name": "Diploma In Carpentry & Wood Training (DCWT)",
+      "slug": "diploma-in-carpentry-wood-training-dcwt-26",
+      "code": "NCSA-0026",
+      "source_id": 26,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 27,
+      "name": "Certificate In Welding & Fabrication (CWF)",
+      "slug": "certificate-in-welding-fabrication-cwf-27",
+      "code": "NCSA-0027",
+      "source_id": 27,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 30,
+      "name": "Diploma In Welding & Fabrication (DWF)",
+      "slug": "diploma-in-welding-fabrication-dwf-30",
+      "code": "NCSA-0030",
+      "source_id": 30,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 31,
+      "name": "Certificate In Upholstery/Sofa/Cushion Manufacturing (CUSM)",
+      "slug": "certificate-in-upholstery-sofa-cushion-manufacturing-cusm-31",
+      "code": "NCSA-0031",
+      "source_id": 31,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 32,
+      "name": "Diploma In Upholstery/Sofa/Cushion Manufacturing (DUSM)",
+      "slug": "diploma-in-upholstery-sofa-cushion-manufacturing-dusm-32",
+      "code": "NCSA-0032",
+      "source_id": 32,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 33,
+      "name": "Certificate In Steel Furniture Manufacturing (CSFM)",
+      "slug": "certificate-in-steel-furniture-manufacturing-csfm-33",
+      "code": "NCSA-0033",
+      "source_id": 33,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 35,
+      "name": "Diploma In Steel Furniture Manufacturing (DDSFM)",
+      "slug": "diploma-in-steel-furniture-manufacturing-ddsfm-35",
+      "code": "NCSA-0035",
+      "source_id": 35,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 36,
+      "name": "Certificate In Servicing Of Motor Pumps (CSMP)",
+      "slug": "certificate-in-servicing-of-motor-pumps-csmp-36",
+      "code": "NCSA-0036",
+      "source_id": 36,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 37,
+      "name": "Diploma In Servicing Of Motor Pumps (DSMP)",
+      "slug": "diploma-in-servicing-of-motor-pumps-dsmp-37",
+      "code": "NCSA-0037",
+      "source_id": 37,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 38,
+      "name": "Certificate In Servicing Of Household Electrical Gadgets (CSHEG)",
+      "slug": "certificate-in-servicing-of-household-electrical-gadgets-csheg-38",
+      "code": "NCSA-0038",
+      "source_id": 38,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS / 270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 230.0
+    },
+    {
+      "id": 39,
+      "name": "Advance Diploma In Servicing Of Household Electrical Gadgets (ADSHEG)",
+      "slug": "advance-diploma-in-servicing-of-household-electrical-gadgets-adsheg-39",
+      "code": "NCSA-0039",
+      "source_id": 39,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 40,
+      "name": "Certificate In Mason (CM)",
+      "slug": "certificate-in-mason-cm-40",
+      "code": "NCSA-0040",
+      "source_id": 40,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 41,
+      "name": "Advance Diploma In Mason (ADM)",
+      "slug": "advance-diploma-in-mason-adm-41",
+      "code": "NCSA-0041",
+      "source_id": 41,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 42,
+      "name": "Certificate In Fire & Safety Engineering (CFSE)",
+      "slug": "certificate-in-fire-safety-engineering-cfse-42",
+      "code": "NCSA-0042",
+      "source_id": 42,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 43,
+      "name": "Advance Diploma In Fire & Safety Engineering (ADFSE)",
+      "slug": "advance-diploma-in-fire-safety-engineering-adfse-43",
+      "code": "NCSA-0043",
+      "source_id": 43,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 44,
+      "name": "Certificate In Food Packaging (CFP)",
+      "slug": "certificate-in-food-packaging-cfp-44",
+      "code": "NCSA-0044",
+      "source_id": 44,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 Months/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 45,
+      "name": "Diploma In Food Packaging (DFP)",
+      "slug": "diploma-in-food-packaging-dfp-45",
+      "code": "NCSA-0045",
+      "source_id": 45,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 46,
+      "name": "Certificate In Packaging (CP)",
+      "slug": "certificate-in-packaging-cp-46",
+      "code": "NCSA-0046",
+      "source_id": 46,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 Months/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 47,
+      "name": "Advance Diploma In Packaging (ADP)",
+      "slug": "advance-diploma-in-packaging-adp-47",
+      "code": "NCSA-0047",
+      "source_id": 47,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 48,
+      "name": "Certificate In Plumbing (CP)",
+      "slug": "certificate-in-plumbing-cp-48",
+      "code": "NCSA-0048",
+      "source_id": 48,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 49,
+      "name": "Advance Diploma In Plumbing (ADP)",
+      "slug": "advance-diploma-in-plumbing-adp-49",
+      "code": "NCSA-0049",
+      "source_id": 49,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 213,
+      "name": "Certificate in Telecom-Tower Technician (CTTT)",
+      "slug": "certificate-in-telecom-tower-technician-cttt-213",
+      "code": "NCSA-0213",
+      "source_id": 213,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 214,
+      "name": "Diploma In Telecom-Tower Technician (DTTT)",
+      "slug": "diploma-in-telecom-tower-technician-dttt-214",
+      "code": "NCSA-0214",
+      "source_id": 214,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 year /540HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1291,
+      "name": "DIPLOMA IN AGRICULTURE   (DA)",
+      "slug": "diploma-in-agriculture-da-1291",
+      "code": "NCSA-1291",
+      "source_id": 1291,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "12 MONTHS /(540 HOURS)",
+      "eligibility": "10TH PASS",
+      "price_inr": 25000.0,
+      "price_usd": 600.0
+    },
+    {
+      "id": 1295,
+      "name": "Certificate In Real Estate Management (CREM)",
+      "slug": "certificate-in-real-estate-management-crem-1295",
+      "code": "NCSA-1295",
+      "source_id": 1295,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 1296,
+      "name": "Diploma In Real Estate Management (DREM)",
+      "slug": "diploma-in-real-estate-management-drem-1296",
+      "code": "NCSA-1296",
+      "source_id": 1296,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "10TH PASS",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1716,
+      "name": "Certificate In Industrial Safety (CIS)",
+      "slug": "certificate-in-industrial-safety-cis-1716",
+      "code": "NCSA-1716",
+      "source_id": 1716,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS",
+      "price_inr": 12000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1933,
+      "name": "Diploma In Photography  (DP)",
+      "slug": "diploma-in-photography-dp-1933",
+      "code": "NCSA-1933",
+      "source_id": 1933,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1934,
+      "name": "Certificate In Photography  (CP)",
+      "slug": "certificate-in-photography-cp-1934",
+      "code": "NCSA-1934",
+      "source_id": 1934,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1939,
+      "name": "Advance Diploma in Drawing and Painting (ADDP)",
+      "slug": "advance-diploma-in-drawing-and-painting-addp-1939",
+      "code": "NCSA-1939",
+      "source_id": 1939,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1940,
+      "name": "Certificate in Drawing and Painting (CDP)",
+      "slug": "certificate-in-drawing-and-painting-cdp-1940",
+      "code": "NCSA-1940",
+      "source_id": 1940,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1943,
+      "name": "Advance Diploma in Industrial Safety (ADIS)",
+      "slug": "advance-diploma-in-industrial-safety-adis-1943",
+      "code": "NCSA-1943",
+      "source_id": 1943,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 18000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1944,
+      "name": "Certificate In Industrial Safety (CIS)",
+      "slug": "certificate-in-industrial-safety-cis-1944",
+      "code": "NCSA-1944",
+      "source_id": 1944,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1945,
+      "name": "Diploma In Industrial Safety & Disaster Management  (DIS&DM)",
+      "slug": "diploma-in-industrial-safety-disaster-management-dis-dm-1945",
+      "code": "NCSA-1945",
+      "source_id": 1945,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1946,
+      "name": "Certificate In Industrial Safety & Disaster Management  (CIS&DM)",
+      "slug": "certificate-in-industrial-safety-disaster-management-cis-dm-1946",
+      "code": "NCSA-1946",
+      "source_id": 1946,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1947,
+      "name": "Advance Diploma in Solar Energy Technician  (ADSET)",
+      "slug": "advance-diploma-in-solar-energy-technician-adset-1947",
+      "code": "NCSA-1947",
+      "source_id": 1947,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1948,
+      "name": "Certificate in Solar Energy Technician  (CSET)",
+      "slug": "certificate-in-solar-energy-technician-cset-1948",
+      "code": "NCSA-1948",
+      "source_id": 1948,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1949,
+      "name": "Advance Diploma in Insurance and Risk Management  (ADI&RM)",
+      "slug": "advance-diploma-in-insurance-and-risk-management-adi-rm-1949",
+      "code": "NCSA-1949",
+      "source_id": 1949,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1950,
+      "name": "Certificate in Insurance and Risk Management (CIRM)",
+      "slug": "certificate-in-insurance-and-risk-management-cirm-1950",
+      "code": "NCSA-1950",
+      "source_id": 1950,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1955,
+      "name": "Advance Diploma in Banking Sales Representative  (ADBSR)",
+      "slug": "advance-diploma-in-banking-sales-representative-adbsr-1955",
+      "code": "NCSA-1955",
+      "source_id": 1955,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1956,
+      "name": "Certificate in Banking Sales Representative (CBSR)",
+      "slug": "certificate-in-banking-sales-representative-cbsr-1956",
+      "code": "NCSA-1956",
+      "source_id": 1956,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1957,
+      "name": "Advance Diploma in Security Services Management  (ADSSM)",
+      "slug": "advance-diploma-in-security-services-management-adssm-1957",
+      "code": "NCSA-1957",
+      "source_id": 1957,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1958,
+      "name": "Certificate in Security Services Management  (CSSM)",
+      "slug": "certificate-in-security-services-management-cssm-1958",
+      "code": "NCSA-1958",
+      "source_id": 1958,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1959,
+      "name": "Diploma In Digital Marketing  (DDM)",
+      "slug": "diploma-in-digital-marketing-ddm-1959",
+      "code": "NCSA-1959",
+      "source_id": 1959,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1960,
+      "name": "Certificate In Digital Marketing  (CDM)",
+      "slug": "certificate-in-digital-marketing-cdm-1960",
+      "code": "NCSA-1960",
+      "source_id": 1960,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 2968,
+      "name": "Certificate in Book Binding    (CBB)",
+      "slug": "certificate-in-book-binding-cbb-2968",
+      "code": "NCSA-2968",
+      "source_id": 2968,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH /270 hours",
+      "eligibility": "10 from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 2969,
+      "name": "Certificate  in Draftsman  (CD)",
+      "slug": "certificate-in-draftsman-cd-2969",
+      "code": "NCSA-2969",
+      "source_id": 2969,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH /270 hours",
+      "eligibility": "10th from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 4005,
+      "name": "Certificate in Engineer in Training (EIT)",
+      "slug": "certificate-in-engineer-in-training-eit-4005",
+      "code": "NCSA-4005",
+      "source_id": 4005,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10+2 with science",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 4006,
+      "name": "Advance Diploma in Early Childhood Care (ADECC)",
+      "slug": "advance-diploma-in-early-childhood-care-adecc-4006",
+      "code": "NCSA-4006",
+      "source_id": 4006,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 4007,
+      "name": "Certificate in Early Childhood Care (CECC)",
+      "slug": "certificate-in-early-childhood-care-cecc-4007",
+      "code": "NCSA-4007",
+      "source_id": 4007,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 4008,
+      "name": "Advance Diploma in Draftsman (ADD)",
+      "slug": "advance-diploma-in-draftsman-add-4008",
+      "code": "NCSA-4008",
+      "source_id": 4008,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 4011,
+      "name": "Diploma in Book Binding (DBB)",
+      "slug": "diploma-in-book-binding-dbb-4011",
+      "code": "NCSA-4011",
+      "source_id": 4011,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7027,
+      "name": "Certificate in IronSmith",
+      "slug": "certificate-in-ironsmith-7027",
+      "code": "NCSA-7027",
+      "source_id": 7027,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 7028,
+      "name": "Diploma in IronSmith",
+      "slug": "diploma-in-ironsmith-7028",
+      "code": "NCSA-7028",
+      "source_id": 7028,
+      "categories": [
+        "job-oriented",
+        "short-term-skills"
+      ],
+      "duration": "1 Years/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 221,
+      "name": "Typing Certificate In English (TCE)",
+      "slug": "typing-certificate-in-english-tce-221",
+      "code": "NCSA-0221",
+      "source_id": 221,
+      "categories": [
+        "job-oriented"
+      ],
+      "duration": "Contact admissions",
+      "eligibility": "Anyone Who Can Type English",
+      "price_inr": 2499.0,
+      "price_usd": 35.0
+    },
+    {
+      "id": 50,
+      "name": "Certificate In Pharmacy Assistant (CPA)",
+      "slug": "certificate-in-pharmacy-assistant-cpa-50",
+      "code": "NCSA-0050",
+      "source_id": 50,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 51,
+      "name": "Advance Diploma In Pharmacy Assistant (ADPA)",
+      "slug": "advance-diploma-in-pharmacy-assistant-adpa-51",
+      "code": "NCSA-0051",
+      "source_id": 51,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 52,
+      "name": "Certificate In Medical Lab Technology (CMLT)",
+      "slug": "certificate-in-medical-lab-technology-cmlt-52",
+      "code": "NCSA-0052",
+      "source_id": 52,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 Months/270HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 53,
+      "name": "Advanced Diploma In Medical Lab Technology (ADMLT)",
+      "slug": "advanced-diploma-in-medical-lab-technology-admlt-53",
+      "code": "NCSA-0053",
+      "source_id": 53,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 54,
+      "name": "Certificate In ECG Assistant (CEA)",
+      "slug": "certificate-in-ecg-assistant-cea-54",
+      "code": "NCSA-0054",
+      "source_id": 54,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 55,
+      "name": "Advanced Diploma In ECG Assistant (ADEA)",
+      "slug": "advanced-diploma-in-ecg-assistant-adea-55",
+      "code": "NCSA-0055",
+      "source_id": 55,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 56,
+      "name": "Certificate In Dental Assistant (CDA)",
+      "slug": "certificate-in-dental-assistant-cda-56",
+      "code": "NCSA-0056",
+      "source_id": 56,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 57,
+      "name": "Advance Diploma In Dental Assistant (ADDA)",
+      "slug": "advance-diploma-in-dental-assistant-adda-57",
+      "code": "NCSA-0057",
+      "source_id": 57,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "2 YEAR/1080 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 34000.0,
+      "price_usd": 620.0
+    },
+    {
+      "id": 58,
+      "name": "Certificate In Radiology Assistant (CRA)",
+      "slug": "certificate-in-radiology-assistant-cra-58",
+      "code": "NCSA-0058",
+      "source_id": 58,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 59,
+      "name": "Advanced Diploma In Radiology Assistant (ADRA)",
+      "slug": "advanced-diploma-in-radiology-assistant-adra-59",
+      "code": "NCSA-0059",
+      "source_id": 59,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 60,
+      "name": "Certificate In Front Line Health Worker (CFLHW)",
+      "slug": "certificate-in-front-line-health-worker-cflhw-60",
+      "code": "NCSA-0060",
+      "source_id": 60,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 61,
+      "name": "Advanced Diploma In Front Line Health Worker (ADFLHW)",
+      "slug": "advanced-diploma-in-front-line-health-worker-adflhw-61",
+      "code": "NCSA-0061",
+      "source_id": 61,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 62,
+      "name": "Certificate In Nursing Care Assistant (CNCA)",
+      "slug": "certificate-in-nursing-care-assistant-cnca-62",
+      "code": "NCSA-0062",
+      "source_id": 62,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 63,
+      "name": "Advanced Diploma in General Duty Assistant (GDA) (ADGDA)",
+      "slug": "advanced-diploma-in-general-duty-assistant-gda-adgda-63",
+      "code": "NCSA-0063",
+      "source_id": 63,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 64,
+      "name": "Certificate In Multipurpose Health Worker (CMHW)",
+      "slug": "certificate-in-multipurpose-health-worker-cmhw-64",
+      "code": "NCSA-0064",
+      "source_id": 64,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 65,
+      "name": "Advanced Diploma In Multipurpose Health Worker (ADMHW)",
+      "slug": "advanced-diploma-in-multipurpose-health-worker-admhw-65",
+      "code": "NCSA-0065",
+      "source_id": 65,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 66,
+      "name": "Certificate In Optometry (CO)",
+      "slug": "certificate-in-optometry-co-66",
+      "code": "NCSA-0066",
+      "source_id": 66,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 67,
+      "name": "Advanced Diploma In Optometry (ADO)",
+      "slug": "advanced-diploma-in-optometry-ado-67",
+      "code": "NCSA-0067",
+      "source_id": 67,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 68,
+      "name": "Certificate In Operation Theatre Assistant (COTA)",
+      "slug": "certificate-in-operation-theatre-assistant-cota-68",
+      "code": "NCSA-0068",
+      "source_id": 68,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 69,
+      "name": "Advanced Diploma In Operation Theatre Assistant (ADOTT)",
+      "slug": "advanced-diploma-in-operation-theatre-assistant-adott-69",
+      "code": "NCSA-0069",
+      "source_id": 69,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 70,
+      "name": "Certificate In Veterinary Physician Assistant  (CVPA)",
+      "slug": "certificate-in-veterinary-physician-assistant-cvpa-70",
+      "code": "NCSA-0070",
+      "source_id": 70,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 72,
+      "name": "Certificate in Nanny Care (CNC)",
+      "slug": "certificate-in-nanny-care-cnc-72",
+      "code": "NCSA-0072",
+      "source_id": 72,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 74,
+      "name": "Certificate In Physiotherapy (CP)",
+      "slug": "certificate-in-physiotherapy-cp-74",
+      "code": "NCSA-0074",
+      "source_id": 74,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 215,
+      "name": "Rural Medical Practitioner (RMP) (ALLOPATHY)",
+      "slug": "rural-medical-practitioner-rmp-allopathy-215",
+      "code": "NCSA-0215",
+      "source_id": 215,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-3 Year Experience Medical Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 216,
+      "name": "Certificate In Physician Assistant(CPA)",
+      "slug": "certificate-in-physician-assistant-cpa-216",
+      "code": "NCSA-0216",
+      "source_id": 216,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "1OTH PASS10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": null
+    },
+    {
+      "id": 217,
+      "name": "Advance Diploma in Physician Assistant (ADPA)",
+      "slug": "advance-diploma-in-physician-assistant-adpa-217",
+      "code": "NCSA-0217",
+      "source_id": 217,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 218,
+      "name": "Certificate in Blood Collection Assistant (CBCA)",
+      "slug": "certificate-in-blood-collection-assistant-cbca-218",
+      "code": "NCSA-0218",
+      "source_id": 218,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 220,
+      "name": "Diploma in Phlebotomy Technician (Phlebotomist) (DPBT)",
+      "slug": "diploma-in-phlebotomy-technician-phlebotomist-dpbt-220",
+      "code": "NCSA-0220",
+      "source_id": 220,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 174,
+      "name": "Certificate In Hospital Management (CHM)",
+      "slug": "certificate-in-hospital-management-chm-174",
+      "code": "NCSA-0174",
+      "source_id": 174,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 260.0
+    },
+    {
+      "id": 175,
+      "name": "Advance Diploma In Hospital Management (ADHM)",
+      "slug": "advance-diploma-in-hospital-management-adhm-175",
+      "code": "NCSA-0175",
+      "source_id": 175,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 226,
+      "name": "Certificate In FIRST AID Training",
+      "slug": "certificate-in-first-aid-training-226",
+      "code": "NCSA-0226",
+      "source_id": 226,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTH/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 227,
+      "name": "Diploma in Community Medical Service & Essential Drugs (CMS & ED)",
+      "slug": "diploma-in-community-medical-service-essential-drugs-cms-ed-227",
+      "code": "NCSA-0227",
+      "source_id": 227,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "2 YEARs /1080 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 30000.0,
+      "price_usd": 460.0
+    },
+    {
+      "id": 228,
+      "name": "Advance Diploma In Physiotherapy (ADP)",
+      "slug": "advance-diploma-in-physiotherapy-adp-228",
+      "code": "NCSA-0228",
+      "source_id": 228,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10th PASS/2-3 Year Experience Medical Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 287,
+      "name": "Certificate In Allergy and Clinical Immunology (CACL)",
+      "slug": "certificate-in-allergy-and-clinical-immunology-cacl-287",
+      "code": "NCSA-0287",
+      "source_id": 287,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 288,
+      "name": "Advance Diploma in Allergy and Clinical Immunology (ADACL)",
+      "slug": "advance-diploma-in-allergy-and-clinical-immunology-adacl-288",
+      "code": "NCSA-0288",
+      "source_id": 288,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "12TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 1297,
+      "name": "Certificate In First Aid Emergency Care (CFEC)",
+      "slug": "certificate-in-first-aid-emergency-care-cfec-1297",
+      "code": "NCSA-1297",
+      "source_id": 1297,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS / 270 hours",
+      "eligibility": "10th Pass/2-10 Years Experience",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    },
+    {
+      "id": 1306,
+      "name": "Advanced Diploma in Dental Hygiene (ADDH)",
+      "slug": "advanced-diploma-in-dental-hygiene-addh-1306",
+      "code": "NCSA-1306",
+      "source_id": 1306,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-3 Year Experience Medical Field",
+      "price_inr": 18000.0,
+      "price_usd": 450.0
+    },
+    {
+      "id": 1307,
+      "name": "Certificate in Dental Hygiene",
+      "slug": "certificate-in-dental-hygiene-1307",
+      "code": "NCSA-1307",
+      "source_id": 1307,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "10TH PASS/2-3 Year Experience Medical Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 1289,
+      "name": "DIPLOMA IN SANITARY INSPECTOR (DSI)",
+      "slug": "diploma-in-sanitary-inspector-dsi-1289",
+      "code": "NCSA-1289",
+      "source_id": 1289,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 25000.0,
+      "price_usd": 300.0
+    },
+    {
+      "id": 1290,
+      "name": "CERTIFICATE IN SANITARY INSPECTOR (CSI)",
+      "slug": "certificate-in-sanitary-inspector-csi-1290",
+      "code": "NCSA-1290",
+      "source_id": 1290,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 15000.0,
+      "price_usd": 200.0
+    },
+    {
+      "id": 1767,
+      "name": "Diploma in Nanny Care (DNC)",
+      "slug": "diploma-in-nanny-care-dnc-1767",
+      "code": "NCSA-1767",
+      "source_id": 1767,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 450.0
+    },
+    {
+      "id": 1931,
+      "name": "Diploma In Sports Nutrition (DSN)",
+      "slug": "diploma-in-sports-nutrition-dsn-1931",
+      "code": "NCSA-1931",
+      "source_id": 1931,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1932,
+      "name": "Certificate In Sports Nutrition (CSN)",
+      "slug": "certificate-in-sports-nutrition-csn-1932",
+      "code": "NCSA-1932",
+      "source_id": 1932,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1937,
+      "name": "Diploma In Occupational Safety, Health & Environment Management  (DOS,H&EM)",
+      "slug": "diploma-in-occupational-safety-health-environment-management-dos-h-em-1937",
+      "code": "NCSA-1937",
+      "source_id": 1937,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1938,
+      "name": "Certificate In Occupational Safety, Health & Environment Management  (COS,H&EM)",
+      "slug": "certificate-in-occupational-safety-health-environment-management-cos-h-em-1938",
+      "code": "NCSA-1938",
+      "source_id": 1938,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1961,
+      "name": "Advanced Diploma in Geriatric Care & Old Age Care (ADGOAC)",
+      "slug": "advanced-diploma-in-geriatric-care-old-age-care-adgoac-1961",
+      "code": "NCSA-1961",
+      "source_id": 1961,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10th from recognized board",
+      "price_inr": 18000.0,
+      "price_usd": 365.0
+    },
+    {
+      "id": 1962,
+      "name": "Certificate in Old Age Care",
+      "slug": "certificate-in-old-age-care-1962",
+      "code": "NCSA-1962",
+      "source_id": 1962,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10th from recognized board",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 1965,
+      "name": "Diploma in Rural Medical Practitioner (DRMP-Allopathy)",
+      "slug": "diploma-in-rural-medical-practitioner-drmp-allopathy-1965",
+      "code": "NCSA-1965",
+      "source_id": 1965,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "2 YEARS /1080 HOURS",
+      "eligibility": "10TH PASS/2-3 Year Experience Medical Field",
+      "price_inr": 24350.0,
+      "price_usd": 430.0
+    },
+    {
+      "id": 1966,
+      "name": "Advance Diploma in Medical Dressing Technician (ADMDT)",
+      "slug": "advance-diploma-in-medical-dressing-technician-admdt-1966",
+      "code": "NCSA-1966",
+      "source_id": 1966,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1967,
+      "name": "Certificate in Medical Dressing Technician (CMDT)",
+      "slug": "certificate-in-medical-dressing-technician-cmdt-1967",
+      "code": "NCSA-1967",
+      "source_id": 1967,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": null
+    },
+    {
+      "id": 2984,
+      "name": "Diploma in Care Giver (Geriatric Caregiver) (DCG)",
+      "slug": "diploma-in-care-giver-geriatric-caregiver-dcg-2984",
+      "code": "NCSA-2984",
+      "source_id": 2984,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 450.0
+    },
+    {
+      "id": 2985,
+      "name": "Certificate in Care Giver (Geriatric Caregiver)  (CCG)",
+      "slug": "certificate-in-care-giver-geriatric-caregiver-ccg-2985",
+      "code": "NCSA-2985",
+      "source_id": 2985,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 4004,
+      "name": "Certificate in X ray Technician",
+      "slug": "certificate-in-x-ray-technician-4004",
+      "code": "NCSA-4004",
+      "source_id": 4004,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": null
+    },
+    {
+      "id": 5015,
+      "name": "Medical Dresser (DM)",
+      "slug": "medical-dresser-dm-5015",
+      "code": "NCSA-5015",
+      "source_id": 5015,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": null
+    },
+    {
+      "id": 5016,
+      "name": "CERTIFICATE IN MEDICAL DRESSER (CMD)",
+      "slug": "certificate-in-medical-dresser-cmd-5016",
+      "code": "NCSA-5016",
+      "source_id": 5016,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": null
+    },
+    {
+      "id": 7041,
+      "name": "Diploma in Dental Technician Assistant (DDTA)",
+      "slug": "diploma-in-dental-technician-assistant-ddta-7041",
+      "code": "NCSA-7041",
+      "source_id": 7041,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 8056,
+      "name": "General Duty Assistant (GDA)",
+      "slug": "general-duty-assistant-gda-8056",
+      "code": "NCSA-8056",
+      "source_id": 8056,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 month",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 8057,
+      "name": "Diploma in Social Work (DSW)",
+      "slug": "diploma-in-social-work-dsw-8057",
+      "code": "NCSA-8057",
+      "source_id": 8057,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 22000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1699,
+      "name": "Diploma in Biomedical Equipment Assistance (DBEA)",
+      "slug": "diploma-in-biomedical-equipment-assistance-dbea-1699",
+      "code": "NCSA-1699",
+      "source_id": 1699,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 18000.0,
+      "price_usd": null
+    },
+    {
+      "id": 8058,
+      "name": "Certificate in Pre-Hospital Trauma Assistant (CPTA)",
+      "slug": "certificate-in-pre-hospital-trauma-assistant-cpta-8058",
+      "code": "NCSA-8058",
+      "source_id": 8058,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 MONTHS / 300 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1941,
+      "name": "Advance Diploma in Obesity and Weight Management (ADOWM)",
+      "slug": "advance-diploma-in-obesity-and-weight-management-adowm-1941",
+      "code": "NCSA-1941",
+      "source_id": 1941,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1942,
+      "name": "Certificate in Obesity and Weight Management",
+      "slug": "certificate-in-obesity-and-weight-management-1942",
+      "code": "NCSA-1942",
+      "source_id": 1942,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1456,
+      "name": "Diploma in Medical Records Assistant (DMRA)",
+      "slug": "diploma-in-medical-records-assistant-dmra-1456",
+      "code": "NCSA-1456",
+      "source_id": 1456,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 25000.0,
+      "price_usd": 560.0
+    },
+    {
+      "id": 9060,
+      "name": "Diploma in Emergency Medical Technology (EMT-Basic) (DEMT)",
+      "slug": "diploma-in-emergency-medical-technology-emt-basic-demt-9060",
+      "code": "NCSA-9060",
+      "source_id": 9060,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9061,
+      "name": "Diploma in Pre-Hospital Trauma Care (PHTA)",
+      "slug": "diploma-in-pre-hospital-trauma-care-phta-9061",
+      "code": "NCSA-9061",
+      "source_id": 9061,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9062,
+      "name": "Diploma in Emergency Care Assistance (DECA)",
+      "slug": "diploma-in-emergency-care-assistance-deca-9062",
+      "code": "NCSA-9062",
+      "source_id": 9062,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9065,
+      "name": "Diploma in ASU Pharmacy Machine Operator (DAPMO)",
+      "slug": "diploma-in-asu-pharmacy-machine-operator-dapmo-9065",
+      "code": "NCSA-9065",
+      "source_id": 9065,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9067,
+      "name": "Diploma in Healthcare Housekeeping (Hospital Hygiene Aide) (DHH)",
+      "slug": "diploma-in-healthcare-housekeeping-hospital-hygiene-aide-dhh-9067",
+      "code": "NCSA-9067",
+      "source_id": 9067,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9068,
+      "name": "Diploma in Telehealth Services Coordinator (DTSC)",
+      "slug": "diploma-in-telehealth-services-coordinator-dtsc-9068",
+      "code": "NCSA-9068",
+      "source_id": 9068,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9069,
+      "name": "Diploma in Hospital Front Desk Coordinator (DHFDC)",
+      "slug": "diploma-in-hospital-front-desk-coordinator-dhfdc-9069",
+      "code": "NCSA-9069",
+      "source_id": 9069,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9070,
+      "name": "Diploma in CSSD Assistant (Sterile Processing) (DCA)",
+      "slug": "diploma-in-cssd-assistant-sterile-processing-dca-9070",
+      "code": "NCSA-9070",
+      "source_id": 9070,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9071,
+      "name": "Diploma in Transplant Coordinator (DTC)",
+      "slug": "diploma-in-transplant-coordinator-dtc-9071",
+      "code": "NCSA-9071",
+      "source_id": 9071,
+      "categories": [
+        "paramedical"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 75,
+      "name": "Certificate In Basic Computer & Internet Operator (CBCIO)",
+      "slug": "certificate-in-basic-computer-internet-operator-cbcio-75",
+      "code": "NCSA-0075",
+      "source_id": 75,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTH",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 5000.0,
+      "price_usd": 75.0
+    },
+    {
+      "id": 76,
+      "name": "Certificate In Computer Teacher training (CCTT)",
+      "slug": "certificate-in-computer-teacher-training-cctt-76",
+      "code": "NCSA-0076",
+      "source_id": 76,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS / 300 hours",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 5000.0,
+      "price_usd": 75.0
+    },
+    {
+      "id": 77,
+      "name": "Certificate In Computer Fundamentals, MS-DOS, Windows 98 (CCF)",
+      "slug": "certificate-in-computer-fundamentals-ms-dos-windows-98-ccf-77",
+      "code": "NCSA-0077",
+      "source_id": 77,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTH",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 5000.0,
+      "price_usd": 75.0
+    },
+    {
+      "id": 78,
+      "name": "Certificate In Ms-Word, Ms-Excel, Ms-PowerPoint (CMS)",
+      "slug": "certificate-in-ms-word-ms-excel-ms-powerpoint-cms-78",
+      "code": "NCSA-0078",
+      "source_id": 78,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 82,
+      "name": "Certificate In Internet (CI)",
+      "slug": "certificate-in-internet-ci-82",
+      "code": "NCSA-0082",
+      "source_id": 82,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 101,
+      "name": "Certificate In Computer Application (CCA)",
+      "slug": "certificate-in-computer-application-cca-101",
+      "code": "NCSA-0101",
+      "source_id": 101,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 102,
+      "name": "Diploma In Computer Application (DCA)",
+      "slug": "diploma-in-computer-application-dca-102",
+      "code": "NCSA-0102",
+      "source_id": 102,
+      "categories": [
+        "computer"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 103,
+      "name": "Advanced Diploma In Computer Application (ADCA)",
+      "slug": "advanced-diploma-in-computer-application-adca-103",
+      "code": "NCSA-0103",
+      "source_id": 103,
+      "categories": [
+        "computer"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS",
+      "price_inr": 12000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 111,
+      "name": "Diploma In Video Editing (DVE)",
+      "slug": "diploma-in-video-editing-dve-111",
+      "code": "NCSA-0111",
+      "source_id": 111,
+      "categories": [
+        "computer"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 128,
+      "name": "Certificate In Laptop Repairing & Maintenance (LRM)",
+      "slug": "certificate-in-laptop-repairing-maintenance-lrm-128",
+      "code": "NCSA-0128",
+      "source_id": 128,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 142,
+      "name": "Certificate In Data Entry Operator (CDEO)",
+      "slug": "certificate-in-data-entry-operator-cdeo-142",
+      "code": "NCSA-0142",
+      "source_id": 142,
+      "categories": [
+        "computer"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 5000.0,
+      "price_usd": 99.0
+    },
+    {
+      "id": 163,
+      "name": "Advance Diploma In Automobile Engineering Services (ADAES)",
+      "slug": "advance-diploma-in-automobile-engineering-services-adaes-163",
+      "code": "NCSA-0163",
+      "source_id": 163,
+      "categories": [
+        "computer",
+        "mechanical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 164,
+      "name": "Certificate In AutoCAD Civil Engineering (CACCE)",
+      "slug": "certificate-in-autocad-civil-engineering-cacce-164",
+      "code": "NCSA-0164",
+      "source_id": 164,
+      "categories": [
+        "computer",
+        "civil"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 156,
+      "name": "Advance Diploma In Electrical Engineering Services (ADEES)",
+      "slug": "advance-diploma-in-electrical-engineering-services-adees-156",
+      "code": "NCSA-0156",
+      "source_id": 156,
+      "categories": [
+        "computer",
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7023,
+      "name": "Advanced MS Office Course (Word, Excel, PowerPoint)",
+      "slug": "advanced-ms-office-course-word-excel-powerpoint-7023",
+      "code": "NCSA-7023",
+      "source_id": 7023,
+      "categories": [
+        "computer"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 147,
+      "name": "Certificate In Electrician (CE)",
+      "slug": "certificate-in-electrician-ce-147",
+      "code": "NCSA-0147",
+      "source_id": 147,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 148,
+      "name": "Advance Diploma Course In Electrician (ADCE)",
+      "slug": "advance-diploma-course-in-electrician-adce-148",
+      "code": "NCSA-0148",
+      "source_id": 148,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 149,
+      "name": "CERTIFICATE IN WIREMAN (CW)",
+      "slug": "certificate-in-wireman-cw-149",
+      "code": "NCSA-0149",
+      "source_id": 149,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 150,
+      "name": "Advance Diploma Course In Wireman (ADCW)",
+      "slug": "advance-diploma-course-in-wireman-adcw-150",
+      "code": "NCSA-0150",
+      "source_id": 150,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 151,
+      "name": "Certificate In Heating Ventilation & Air Conditioning (CHVAC)",
+      "slug": "certificate-in-heating-ventilation-air-conditioning-chvac-151",
+      "code": "NCSA-0151",
+      "source_id": 151,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 152,
+      "name": "Advance Diploma In Heating Ventilation & Air Conditioning (ADHVAC)",
+      "slug": "advance-diploma-in-heating-ventilation-air-conditioning-adhvac-152",
+      "code": "NCSA-0152",
+      "source_id": 152,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 153,
+      "name": "Certificate In Electrical Wireman’s Trade (CEWT)",
+      "slug": "certificate-in-electrical-wireman-s-trade-cewt-153",
+      "code": "NCSA-0153",
+      "source_id": 153,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 154,
+      "name": "Certificate In A.C & Refrigeration Services (CACRS)",
+      "slug": "certificate-in-a-c-refrigeration-services-cacrs-154",
+      "code": "NCSA-0154",
+      "source_id": 154,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 155,
+      "name": "Diploma In A.C & Refrigeration Services (DACRS)",
+      "slug": "diploma-in-a-c-refrigeration-services-dacrs-155",
+      "code": "NCSA-0155",
+      "source_id": 155,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 2965,
+      "name": "Advanced Diploma in Electrical Wireman (ADEW)",
+      "slug": "advanced-diploma-in-electrical-wireman-adew-2965",
+      "code": "NCSA-2965",
+      "source_id": 2965,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 Year / 540 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 2967,
+      "name": "Advance Diploma in A.C & Refrigeration Services",
+      "slug": "advance-diploma-in-a-c-refrigeration-services-2967",
+      "code": "NCSA-2967",
+      "source_id": 2967,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 20000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 2978,
+      "name": "CERTIFICATE IN ELECTRICAL WORKMAN CERTIFICATE OF COMPETENCY  (CEWCC)",
+      "slug": "certificate-in-electrical-workman-certificate-of-competency-cewcc-2978",
+      "code": "NCSA-2978",
+      "source_id": 2978,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "6 MONTH /270 hours",
+      "eligibility": "10+2 from recognized board",
+      "price_inr": 8000.0,
+      "price_usd": 165.0
+    },
+    {
+      "id": 2979,
+      "name": "DIPLOMA IN ELECTRICAL WORKMAN CERTIFICATE OF COMPETENCY  (DEWCC)",
+      "slug": "diploma-in-electrical-workman-certificate-of-competency-dewcc-2979",
+      "code": "NCSA-2979",
+      "source_id": 2979,
+      "categories": [
+        "electrical"
+      ],
+      "duration": "1 Year / 540 hours",
+      "eligibility": "10+2 from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 157,
+      "name": "Certificate In Motorcycle Mechanic Training (CMMT)",
+      "slug": "certificate-in-motorcycle-mechanic-training-cmmt-157",
+      "code": "NCSA-0157",
+      "source_id": 157,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 158,
+      "name": "Certificate In Motorcycle Service & Repair (CMSR)",
+      "slug": "certificate-in-motorcycle-service-repair-cmsr-158",
+      "code": "NCSA-0158",
+      "source_id": 158,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 159,
+      "name": "Certificate In Motor Vehicle Mechanic (4 Wheeler) (CMVM)",
+      "slug": "certificate-in-motor-vehicle-mechanic-4-wheeler-cmvm-159",
+      "code": "NCSA-0159",
+      "source_id": 159,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 160,
+      "name": "Certificate In Welding Trade (CWT)",
+      "slug": "certificate-in-welding-trade-cwt-160",
+      "code": "NCSA-0160",
+      "source_id": 160,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 161,
+      "name": "Certificate In Turner-Fitter Trade (CTFT)",
+      "slug": "certificate-in-turner-fitter-trade-ctft-161",
+      "code": "NCSA-0161",
+      "source_id": 161,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 162,
+      "name": "Advance Diploma In Mechanical Engineering Services (ADMES)",
+      "slug": "advance-diploma-in-mechanical-engineering-services-admes-162",
+      "code": "NCSA-0162",
+      "source_id": 162,
+      "categories": [
+        "mechanical"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 166,
+      "name": "Certificate In Interior Design And Decoration (CIDD)",
+      "slug": "certificate-in-interior-design-and-decoration-cidd-166",
+      "code": "NCSA-0166",
+      "source_id": 166,
+      "categories": [
+        "civil"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 167,
+      "name": "Advanced Diploma In Interior Design And Decoration (ADIDD)",
+      "slug": "advanced-diploma-in-interior-design-and-decoration-adidd-167",
+      "code": "NCSA-0167",
+      "source_id": 167,
+      "categories": [
+        "civil"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 168,
+      "name": "Certificate In Construction Site Supervisor (CCSS)",
+      "slug": "certificate-in-construction-site-supervisor-ccss-168",
+      "code": "NCSA-0168",
+      "source_id": 168,
+      "categories": [
+        "civil"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 169,
+      "name": "Advanced Diploma In Construction Site Supervisor (ADCSS)",
+      "slug": "advanced-diploma-in-construction-site-supervisor-adcss-169",
+      "code": "NCSA-0169",
+      "source_id": 169,
+      "categories": [
+        "civil"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1935,
+      "name": "Diploma In Building and Construction (DBC)",
+      "slug": "diploma-in-building-and-construction-dbc-1935",
+      "code": "NCSA-1935",
+      "source_id": 1935,
+      "categories": [
+        "civil"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1936,
+      "name": "Certificate In Building and Construction",
+      "slug": "certificate-in-building-and-construction-1936",
+      "code": "NCSA-1936",
+      "source_id": 1936,
+      "categories": [
+        "civil"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 194,
+      "name": "Certificate In Dress Designing & Tailoring (CDDT)",
+      "slug": "certificate-in-dress-designing-tailoring-cddt-194",
+      "code": "NCSA-0194",
+      "source_id": 194,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 195,
+      "name": "Diploma in Dress Designing & Tailoring (DDDT)",
+      "slug": "diploma-in-dress-designing-tailoring-dddt-195",
+      "code": "NCSA-0195",
+      "source_id": 195,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 196,
+      "name": "Diploma In Cutting & Sewing (DCS)",
+      "slug": "diploma-in-cutting-sewing-dcs-196",
+      "code": "NCSA-0196",
+      "source_id": 196,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 197,
+      "name": "Certificate In Cutting & Sewing (CCS)",
+      "slug": "certificate-in-cutting-sewing-ccs-197",
+      "code": "NCSA-0197",
+      "source_id": 197,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 198,
+      "name": "Certificate In Fashion Design (CFD)",
+      "slug": "certificate-in-fashion-design-cfd-198",
+      "code": "NCSA-0198",
+      "source_id": 198,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 199,
+      "name": "Diploma In Fashion Design (DFD)",
+      "slug": "diploma-in-fashion-design-dfd-199",
+      "code": "NCSA-0199",
+      "source_id": 199,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 200,
+      "name": "Certificate In Tailoring & Designing (CTD)",
+      "slug": "certificate-in-tailoring-designing-ctd-200",
+      "code": "NCSA-0200",
+      "source_id": 200,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 201,
+      "name": "Diploma In Tailoring & Designing (DTD)",
+      "slug": "diploma-in-tailoring-designing-dtd-201",
+      "code": "NCSA-0201",
+      "source_id": 201,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 202,
+      "name": "Certificate In Basic Tailoring (CBT)",
+      "slug": "certificate-in-basic-tailoring-cbt-202",
+      "code": "NCSA-0202",
+      "source_id": 202,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 203,
+      "name": "Diploma In Basic Tailoring (DBT)",
+      "slug": "diploma-in-basic-tailoring-dbt-203",
+      "code": "NCSA-0203",
+      "source_id": 203,
+      "categories": [
+        "tailoring"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 204,
+      "name": "Certificate In Hair Designing (CHD)",
+      "slug": "certificate-in-hair-designing-chd-204",
+      "code": "NCSA-0204",
+      "source_id": 204,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 205,
+      "name": "Advance Diploma In Hair Designing (ADHD)",
+      "slug": "advance-diploma-in-hair-designing-adhd-205",
+      "code": "NCSA-0205",
+      "source_id": 205,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 206,
+      "name": "Certificate In Salon Management (CSM)",
+      "slug": "certificate-in-salon-management-csm-206",
+      "code": "NCSA-0206",
+      "source_id": 206,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 207,
+      "name": "Advance Diploma In Salon Management (ADSM)",
+      "slug": "advance-diploma-in-salon-management-adsm-207",
+      "code": "NCSA-0207",
+      "source_id": 207,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 208,
+      "name": "Certificate In Make-Up (CM)",
+      "slug": "certificate-in-make-up-cm-208",
+      "code": "NCSA-0208",
+      "source_id": 208,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 209,
+      "name": "Advance Diploma In Make-Up (ADM)",
+      "slug": "advance-diploma-in-make-up-adm-209",
+      "code": "NCSA-0209",
+      "source_id": 209,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 210,
+      "name": "Certificate In Make-Up And Styling (CMUS)",
+      "slug": "certificate-in-make-up-and-styling-cmus-210",
+      "code": "NCSA-0210",
+      "source_id": 210,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 212,
+      "name": "Advanced Diploma In Make-Up And Styling (ADMUS)",
+      "slug": "advanced-diploma-in-make-up-and-styling-admus-212",
+      "code": "NCSA-0212",
+      "source_id": 212,
+      "categories": [
+        "beautician"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 170,
+      "name": "Certificate In Hotel And Tourism Management (CHTM)",
+      "slug": "certificate-in-hotel-and-tourism-management-chtm-170",
+      "code": "NCSA-0170",
+      "source_id": 170,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 171,
+      "name": "Advance Diploma In Hotel And Tourism Management (ADHTM)",
+      "slug": "advance-diploma-in-hotel-and-tourism-management-adhtm-171",
+      "code": "NCSA-0171",
+      "source_id": 171,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 172,
+      "name": "Certificate In Bar And Restaurant Management (CBRM)",
+      "slug": "certificate-in-bar-and-restaurant-management-cbrm-172",
+      "code": "NCSA-0172",
+      "source_id": 172,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 173,
+      "name": "Advance Diploma In Bar And Restaurant Management (ADBRM)",
+      "slug": "advance-diploma-in-bar-and-restaurant-management-adbrm-173",
+      "code": "NCSA-0173",
+      "source_id": 173,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 176,
+      "name": "Certificate In Food Production (Cookery) (CFP)",
+      "slug": "certificate-in-food-production-cookery-cfp-176",
+      "code": "NCSA-0176",
+      "source_id": 176,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 177,
+      "name": "Advance Diploma In Food Production (Cookery) (ADFP)",
+      "slug": "advance-diploma-in-food-production-cookery-adfp-177",
+      "code": "NCSA-0177",
+      "source_id": 177,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 178,
+      "name": "Certificate In Food And Beverage Operations (CFBO)",
+      "slug": "certificate-in-food-and-beverage-operations-cfbo-178",
+      "code": "NCSA-0178",
+      "source_id": 178,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 179,
+      "name": "Advance Diploma In Food And Beverage Operations (ADFBO)",
+      "slug": "advance-diploma-in-food-and-beverage-operations-adfbo-179",
+      "code": "NCSA-0179",
+      "source_id": 179,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 180,
+      "name": "Certificate In Housekeeping And Maintenance (CHM)",
+      "slug": "certificate-in-housekeeping-and-maintenance-chm-180",
+      "code": "NCSA-0180",
+      "source_id": 180,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 181,
+      "name": "Advance Diploma In Housekeeping And Maintenance (ADHM)",
+      "slug": "advance-diploma-in-housekeeping-and-maintenance-adhm-181",
+      "code": "NCSA-0181",
+      "source_id": 181,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 182,
+      "name": "Certificate In Front Office Operations (CFOO)",
+      "slug": "certificate-in-front-office-operations-cfoo-182",
+      "code": "NCSA-0182",
+      "source_id": 182,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 183,
+      "name": "Advance Diploma In Front Office Operations (ADFOO)",
+      "slug": "advance-diploma-in-front-office-operations-adfoo-183",
+      "code": "NCSA-0183",
+      "source_id": 183,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 184,
+      "name": "Certificate in Bakery And Confectionary (CBC)",
+      "slug": "certificate-in-bakery-and-confectionary-cbc-184",
+      "code": "NCSA-0184",
+      "source_id": 184,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 185,
+      "name": "Diploma in Bakery And Confectionary (DBC)",
+      "slug": "diploma-in-bakery-and-confectionary-dbc-185",
+      "code": "NCSA-0185",
+      "source_id": 185,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 224,
+      "name": "Certificate In Professional Cooking (CPC)",
+      "slug": "certificate-in-professional-cooking-cpc-224",
+      "code": "NCSA-0224",
+      "source_id": 224,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 MONTH/270 HOUR",
+      "eligibility": "10TH PASS",
+      "price_inr": 8000.0,
+      "price_usd": 165.0
+    },
+    {
+      "id": 225,
+      "name": "Advance Diploma In Professional Cooking (ADPC)",
+      "slug": "advance-diploma-in-professional-cooking-adpc-225",
+      "code": "NCSA-0225",
+      "source_id": 225,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1951,
+      "name": "Advance Diploma in Hotel Business Management (ADHBM)",
+      "slug": "advance-diploma-in-hotel-business-management-adhbm-1951",
+      "code": "NCSA-1951",
+      "source_id": 1951,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1952,
+      "name": "Certificate in Hotel Business Management  (CHBM)",
+      "slug": "certificate-in-hotel-business-management-chbm-1952",
+      "code": "NCSA-1952",
+      "source_id": 1952,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "X from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1953,
+      "name": "Advance Diploma in Hotel Management",
+      "slug": "advance-diploma-in-hotel-management-1953",
+      "code": "NCSA-1953",
+      "source_id": 1953,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1954,
+      "name": "Certificate in Hotel Management",
+      "slug": "certificate-in-hotel-management-1954",
+      "code": "NCSA-1954",
+      "source_id": 1954,
+      "categories": [
+        "hotel-management"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "X from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 186,
+      "name": "Certificate In Customer Service Management (CCSM)",
+      "slug": "certificate-in-customer-service-management-ccsm-186",
+      "code": "NCSA-0186",
+      "source_id": 186,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 187,
+      "name": "Diploma In Customer Services Management (DCSM)",
+      "slug": "diploma-in-customer-services-management-dcsm-187",
+      "code": "NCSA-0187",
+      "source_id": 187,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 188,
+      "name": "Certificate In Merchandising And Store Design (CMSD)",
+      "slug": "certificate-in-merchandising-and-store-design-cmsd-188",
+      "code": "NCSA-0188",
+      "source_id": 188,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 189,
+      "name": "Diploma In Merchandising And Store Design (DMSD)",
+      "slug": "diploma-in-merchandising-and-store-design-dmsd-189",
+      "code": "NCSA-0189",
+      "source_id": 189,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 190,
+      "name": "Certificate In Retail Operations (CRO)",
+      "slug": "certificate-in-retail-operations-cro-190",
+      "code": "NCSA-0190",
+      "source_id": 190,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 191,
+      "name": "Diploma In Retail Operations (DRO)",
+      "slug": "diploma-in-retail-operations-dro-191",
+      "code": "NCSA-0191",
+      "source_id": 191,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 192,
+      "name": "Certificate In Store Management (CSM)",
+      "slug": "certificate-in-store-management-csm-192",
+      "code": "NCSA-0192",
+      "source_id": 192,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 193,
+      "name": "Advanced Diploma In Store Management (ADSM)",
+      "slug": "advanced-diploma-in-store-management-adsm-193",
+      "code": "NCSA-0193",
+      "source_id": 193,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1298,
+      "name": "Certificate In Material Management (CMM)",
+      "slug": "certificate-in-material-management-cmm-1298",
+      "code": "NCSA-1298",
+      "source_id": 1298,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 Months /270 HOURS",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 1299,
+      "name": "Diploma In Material Management (DMM)",
+      "slug": "diploma-in-material-management-dmm-1299",
+      "code": "NCSA-1299",
+      "source_id": 1299,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "12 MONTH/540 HOURS",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1302,
+      "name": "Certified Inventory Control Supervisor (CICS)",
+      "slug": "certified-inventory-control-supervisor-cics-1302",
+      "code": "NCSA-1302",
+      "source_id": 1302,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "12TH PASS or Equivalent",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 1303,
+      "name": "Diploma in Inventory Control Supervisor (DICS)",
+      "slug": "diploma-in-inventory-control-supervisor-dics-1303",
+      "code": "NCSA-1303",
+      "source_id": 1303,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "12TH PASS or Equivalent",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 2971,
+      "name": "DIPLOMA IN QUALITY MANAGEMENT   (DQM)",
+      "slug": "diploma-in-quality-management-dqm-2971",
+      "code": "NCSA-2971",
+      "source_id": 2971,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 Year / 540 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 4009,
+      "name": "Certificate in Supply Chain Management (CSCM)",
+      "slug": "certificate-in-supply-chain-management-cscm-4009",
+      "code": "NCSA-4009",
+      "source_id": 4009,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 4010,
+      "name": "Diploma in Supply Chain Management (DSCM)",
+      "slug": "diploma-in-supply-chain-management-dscm-4010",
+      "code": "NCSA-4010",
+      "source_id": 4010,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6015,
+      "name": "CERTIFICATE IN OPERATIONS MANAGEMENT(COM)",
+      "slug": "certificate-in-operations-management-com-6015",
+      "code": "NCSA-6015",
+      "source_id": 6015,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 6016,
+      "name": "Certificate in Project Management Professional (CPMP)",
+      "slug": "certificate-in-project-management-professional-cpmp-6016",
+      "code": "NCSA-6016",
+      "source_id": 6016,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1862,
+      "name": "Diploma in Information Technology",
+      "slug": "diploma-in-information-technology-1862",
+      "code": "NCSA-1862",
+      "source_id": 1862,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 Years",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 24000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1869,
+      "name": "Diploma in Retail Management",
+      "slug": "diploma-in-retail-management-1869",
+      "code": "NCSA-1869",
+      "source_id": 1869,
+      "categories": [
+        "retail-management"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 247,
+      "name": "Diploma in Ayurveda Therapy (Ayurveda Therapist) (DAT)",
+      "slug": "diploma-in-ayurveda-therapy-ayurveda-therapist-dat-247",
+      "code": "NCSA-0247",
+      "source_id": 247,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "12 MONTHS/ 600 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience Medical Field",
+      "price_inr": 18000.0,
+      "price_usd": 450.0
+    },
+    {
+      "id": 263,
+      "name": "Diploma in Panchakarma Therapy Assistance (DPTA)",
+      "slug": "diploma-in-panchakarma-therapy-assistance-dpta-263",
+      "code": "NCSA-0263",
+      "source_id": 263,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 6018,
+      "name": "Ayurvedic Massage Practitioner (Sneha Chikitsa Visharada)",
+      "slug": "ayurvedic-massage-practitioner-sneha-chikitsa-visharada-6018",
+      "code": "NCSA-6018",
+      "source_id": 6018,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 20000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 6019,
+      "name": "Certificate in Ayurveda Medicine (CAM) [Ayurvidya Pravesh]",
+      "slug": "certificate-in-ayurveda-medicine-cam-ayurvidya-pravesh-6019",
+      "code": "NCSA-6019",
+      "source_id": 6019,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 18000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6020,
+      "name": "Certificate in Pharmacy (Ayurveda) (Aushadhi Kalpa Vigyana)",
+      "slug": "certificate-in-pharmacy-ayurveda-aushadhi-kalpa-vigyana-6020",
+      "code": "NCSA-6020",
+      "source_id": 6020,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6021,
+      "name": "Certificate in Health Counsellor (Ayurveda) [Swasthya Margadarshak]",
+      "slug": "certificate-in-health-counsellor-ayurveda-swasthya-margadarshak-6021",
+      "code": "NCSA-6021",
+      "source_id": 6021,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6022,
+      "name": "Diploma in Health & Wellness Coaching (Ayurvedic Wellness Practitioner) (DHWC)",
+      "slug": "diploma-in-health-wellness-coaching-ayurvedic-wellness-practitioner-dhwc-6022",
+      "code": "NCSA-6022",
+      "source_id": 6022,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year / 600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 20000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 6023,
+      "name": "Certificate Course in Ayurvedic Dietician and Nutrition (CCADN) [Ahara Vigyana Prashikshan]",
+      "slug": "certificate-course-in-ayurvedic-dietician-and-nutrition-ccadn-ahara-vigyana-prashikshan-6023",
+      "code": "NCSA-6023",
+      "source_id": 6023,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS /300 HOURS",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6024,
+      "name": "Certificate Course in Ayurveda Panchakarma and Ayurveda Nursing (CCAPAN) [Panchakarma Sevika Vidya]",
+      "slug": "certificate-course-in-ayurveda-panchakarma-and-ayurveda-nursing-ccapan-panchakarma-sevika-vidya-6024",
+      "code": "NCSA-6024",
+      "source_id": 6024,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS/300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6025,
+      "name": "Certificate in Ayurvedic General Medicine (CAGM) [Ayurveda Samanya Chikitsa]",
+      "slug": "certificate-in-ayurvedic-general-medicine-cagm-ayurveda-samanya-chikitsa-6025",
+      "code": "NCSA-6025",
+      "source_id": 6025,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 6026,
+      "name": "Certificate in Ayurveda Medical Science (CAMS) [Rogi Paricharya evam Panchakarma Shiksha]",
+      "slug": "certificate-in-ayurveda-medical-science-cams-rogi-paricharya-evam-panchakarma-shiksha-6026",
+      "code": "NCSA-6026",
+      "source_id": 6026,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 20000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 6027,
+      "name": "Certificate In Ayurveda Patient Care & Panchakarma Therapy (CAPCP) [Rogi Paricharya evam Panchakarma Shiksha]",
+      "slug": "certificate-in-ayurveda-patient-care-panchakarma-therapy-capcp-rogi-paricharya-evam-panchakarma-shiksha-6027",
+      "code": "NCSA-6027",
+      "source_id": 6027,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 18000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 6028,
+      "name": "Rural Ayurvedic Practitioner (RMP-A) [Grameena Ayurveda Chikitsaka]",
+      "slug": "rural-ayurvedic-practitioner-rmp-a-grameena-ayurveda-chikitsaka-6028",
+      "code": "NCSA-6028",
+      "source_id": 6028,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 20000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 271,
+      "name": "Certificate Course in Ayurveda Panchakarma(CCAP) (Panchakarma Tanta Pravesh)",
+      "slug": "certificate-course-in-ayurveda-panchakarma-ccap-panchakarma-tanta-pravesh-271",
+      "code": "NCSA-0271",
+      "source_id": 271,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS/270 HOURS",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7031,
+      "name": "Certified Course in Twak Rog Vigyana (CCTRV) [Ayurveda Clinical Dermatology]",
+      "slug": "certified-course-in-twak-rog-vigyana-cctrv-ayurveda-clinical-dermatology-7031",
+      "code": "NCSA-7031",
+      "source_id": 7031,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "3 MONTH/150 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7033,
+      "name": "Certificate In Ayurveda Products & Clinical Applications (CAPCA) [Aushadha Nirmaan & Chikitsa Prayoga]",
+      "slug": "certificate-in-ayurveda-products-clinical-applications-capca-aushadha-nirmaan-chikitsa-prayoga-7033",
+      "code": "NCSA-7033",
+      "source_id": 7033,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7034,
+      "name": "Certificate In Ayurveda Nursing(CAN) [Ayurveda Paricharya]",
+      "slug": "certificate-in-ayurveda-nursing-can-ayurveda-paricharya-7034",
+      "code": "NCSA-7034",
+      "source_id": 7034,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 HOURS",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7035,
+      "name": "Certificate Ayurveda Physiotherapy(CAP) [Ayurveda Kriya Chikitsa]",
+      "slug": "certificate-ayurveda-physiotherapy-cap-ayurveda-kriya-chikitsa-7035",
+      "code": "NCSA-7035",
+      "source_id": 7035,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 MONTHS / 300 HOURS",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 243,
+      "name": "Diploma in Massage Therapy (Ayurveda Masseur) (DMT)",
+      "slug": "diploma-in-massage-therapy-ayurveda-masseur-dmt-243",
+      "code": "NCSA-0243",
+      "source_id": 243,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10th Pass/2-3 Year Experience Medical Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 270,
+      "name": "Diploma in Panchakarma Therapy (Panchakarma Technician) (DPT)",
+      "slug": "diploma-in-panchakarma-therapy-panchakarma-technician-dpt-270",
+      "code": "NCSA-0270",
+      "source_id": 270,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "12 MONTHS/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 2976,
+      "name": "Diploma in Diabetes Care Assistance (Diabetes Care & Diet) (DDCA)",
+      "slug": "diploma-in-diabetes-care-assistance-diabetes-care-diet-ddca-2976",
+      "code": "NCSA-2976",
+      "source_id": 2976,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year / 540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 3004,
+      "name": "Certificate Course in Ayurvedic Cosmetology",
+      "slug": "certificate-course-in-ayurvedic-cosmetology-3004",
+      "code": "NCSA-3004",
+      "source_id": 3004,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "6 Month / 300 hours",
+      "eligibility": "ALL LEVEL",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1312,
+      "name": "Diploma in Ayurveda Dietetics (DAD)",
+      "slug": "diploma-in-ayurveda-dietetics-dad-1312",
+      "code": "NCSA-1312",
+      "source_id": 1312,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 YEAR/600 HOURS",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 24000.0,
+      "price_usd": 560.0
+    },
+    {
+      "id": 9063,
+      "name": "Diploma in Kshara Karma Therapy (DKKT)",
+      "slug": "diploma-in-kshara-karma-therapy-dkkt-9063",
+      "code": "NCSA-9063",
+      "source_id": 9063,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9064,
+      "name": "Diploma in Varmam-Marma Therapy (DVMT)",
+      "slug": "diploma-in-varmam-marma-therapy-dvmt-9064",
+      "code": "NCSA-9064",
+      "source_id": 9064,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9066,
+      "name": "Diploma in Garbhini Mitra (Maternal Care Assistant) (DGM)",
+      "slug": "diploma-in-garbhini-mitra-maternal-care-assistant-dgm-9066",
+      "code": "NCSA-9066",
+      "source_id": 9066,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 9072,
+      "name": "Diploma in Cupping Therapy (Hijama) (DCT)",
+      "slug": "diploma-in-cupping-therapy-hijama-dct-9072",
+      "code": "NCSA-9072",
+      "source_id": 9072,
+      "categories": [
+        "ayurvedic"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 500.0
+    },
+    {
+      "id": 1292,
+      "name": "DIPLOMA IN SEMI CLASSICAL DANCE",
+      "slug": "diploma-in-semi-classical-dance-1292",
+      "code": "NCSA-1292",
+      "source_id": 1292,
+      "categories": [
+        "dance"
+      ],
+      "duration": "24 MONTHS /(1100 HOURS)",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 255.0
+    },
+    {
+      "id": 1792,
+      "name": "Bachelor of Science in Yoga",
+      "slug": "bachelor-of-science-in-yoga-1792",
+      "code": "NCSA-1792",
+      "source_id": 1792,
+      "categories": [
+        "yoga"
+      ],
+      "duration": "3 Years",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 60000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1793,
+      "name": "Bachelor of Arts in Yoga",
+      "slug": "bachelor-of-arts-in-yoga-1793",
+      "code": "NCSA-1793",
+      "source_id": 1793,
+      "categories": [
+        "yoga"
+      ],
+      "duration": "3 Years",
+      "eligibility": "12TH PASS OR EQUIVALENT",
+      "price_inr": 60000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1963,
+      "name": "Certificate in Yoga",
+      "slug": "certificate-in-yoga-1963",
+      "code": "NCSA-1963",
+      "source_id": 1963,
+      "categories": [
+        "yoga"
+      ],
+      "duration": "6 Months/270 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 280.0
+    },
+    {
+      "id": 1964,
+      "name": "Advance Diploma in Yoga Therapy (Yoga Therapy Assistant) (ADYT)",
+      "slug": "advance-diploma-in-yoga-therapy-yoga-therapy-assistant-adyt-1964",
+      "code": "NCSA-1964",
+      "source_id": 1964,
+      "categories": [
+        "yoga"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1713,
+      "name": "Diploma in Naturopathy Assistant (DNA)",
+      "slug": "diploma-in-naturopathy-assistant-dna-1713",
+      "code": "NCSA-1713",
+      "source_id": 1713,
+      "categories": [
+        "yoga"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII with Science from recognized board",
+      "price_inr": 25000.0,
+      "price_usd": 560.0
+    },
+    {
+      "id": 1907,
+      "name": "Diploma In Nursery Teacher Training-DNTT",
+      "slug": "diploma-in-nursery-teacher-training-dntt-1907",
+      "code": "NCSA-1907",
+      "source_id": 1907,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Years/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1908,
+      "name": "Certificate In Nursery Teacher Training-CNTT",
+      "slug": "certificate-in-nursery-teacher-training-cntt-1908",
+      "code": "NCSA-1908",
+      "source_id": 1908,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 1909,
+      "name": "Diploma In Fitness Trainer",
+      "slug": "diploma-in-fitness-trainer-1909",
+      "code": "NCSA-1909",
+      "source_id": 1909,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Years/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 1910,
+      "name": "Certificate In Fitness Trainer",
+      "slug": "certificate-in-fitness-trainer-1910",
+      "code": "NCSA-1910",
+      "source_id": 1910,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 1911,
+      "name": "Diploma In Library Science (DILS)",
+      "slug": "diploma-in-library-science-dils-1911",
+      "code": "NCSA-1911",
+      "source_id": 1911,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1912,
+      "name": "Certificate In Library Science",
+      "slug": "certificate-in-library-science-1912",
+      "code": "NCSA-1912",
+      "source_id": 1912,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1913,
+      "name": "Diploma In Drawing & Painting Teacher Training",
+      "slug": "diploma-in-drawing-painting-teacher-training-1913",
+      "code": "NCSA-1913",
+      "source_id": 1913,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1914,
+      "name": "Certificate In Drawing & Painting Teacher Training",
+      "slug": "certificate-in-drawing-painting-teacher-training-1914",
+      "code": "NCSA-1914",
+      "source_id": 1914,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1915,
+      "name": "Diploma In Primary Teacher Training",
+      "slug": "diploma-in-primary-teacher-training-1915",
+      "code": "NCSA-1915",
+      "source_id": 1915,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1916,
+      "name": "Certificate In Primary Teacher Training",
+      "slug": "certificate-in-primary-teacher-training-1916",
+      "code": "NCSA-1916",
+      "source_id": 1916,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1917,
+      "name": "Diploma In Montessori Teacher Training",
+      "slug": "diploma-in-montessori-teacher-training-1917",
+      "code": "NCSA-1917",
+      "source_id": 1917,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1918,
+      "name": "Certificate In Montessori Teacher Training",
+      "slug": "certificate-in-montessori-teacher-training-1918",
+      "code": "NCSA-1918",
+      "source_id": 1918,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1919,
+      "name": "Diploma In Physical Education",
+      "slug": "diploma-in-physical-education-1919",
+      "code": "NCSA-1919",
+      "source_id": 1919,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1920,
+      "name": "Certificate In Physical Education",
+      "slug": "certificate-in-physical-education-1920",
+      "code": "NCSA-1920",
+      "source_id": 1920,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1921,
+      "name": "Diploma In Personality Development Trainer",
+      "slug": "diploma-in-personality-development-trainer-1921",
+      "code": "NCSA-1921",
+      "source_id": 1921,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1922,
+      "name": "Certificate In Personality Development Trainer",
+      "slug": "certificate-in-personality-development-trainer-1922",
+      "code": "NCSA-1922",
+      "source_id": 1922,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1923,
+      "name": "Diploma In Pre-Primary Teacher Training",
+      "slug": "diploma-in-pre-primary-teacher-training-1923",
+      "code": "NCSA-1923",
+      "source_id": 1923,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1924,
+      "name": "Certificate In Pre-Primary Teacher Training",
+      "slug": "certificate-in-pre-primary-teacher-training-1924",
+      "code": "NCSA-1924",
+      "source_id": 1924,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 MONTHS/ 270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1925,
+      "name": "Diploma In Communication Skills Trainers",
+      "slug": "diploma-in-communication-skills-trainers-1925",
+      "code": "NCSA-1925",
+      "source_id": 1925,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1926,
+      "name": "Certificate In Communication Skills Trainers",
+      "slug": "certificate-in-communication-skills-trainers-1926",
+      "code": "NCSA-1926",
+      "source_id": 1926,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1927,
+      "name": "Diploma In English Teacher Training",
+      "slug": "diploma-in-english-teacher-training-1927",
+      "code": "NCSA-1927",
+      "source_id": 1927,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1928,
+      "name": "Certificate In English Teacher Training",
+      "slug": "certificate-in-english-teacher-training-1928",
+      "code": "NCSA-1928",
+      "source_id": 1928,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1929,
+      "name": "Diploma In School Management",
+      "slug": "diploma-in-school-management-1929",
+      "code": "NCSA-1929",
+      "source_id": 1929,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 15000.0,
+      "price_usd": null
+    },
+    {
+      "id": 1930,
+      "name": "Certificate In School Management",
+      "slug": "certificate-in-school-management-1930",
+      "code": "NCSA-1930",
+      "source_id": 1930,
+      "categories": [
+        "teacher-training"
+      ],
+      "duration": "6 month /270 HOURS",
+      "eligibility": "XII from recognized board",
+      "price_inr": 10000.0,
+      "price_usd": null
+    },
+    {
+      "id": 2963,
+      "name": "Higher Secondary (H.S) /Intermediate (12th)",
+      "slug": "higher-secondary-h-s-intermediate-12th-2963",
+      "code": "NCSA-2963",
+      "source_id": 2963,
+      "categories": [
+        "bosse"
+      ],
+      "duration": "1 Year",
+      "eligibility": "10 from recognized board",
+      "price_inr": 25000.0,
+      "price_usd": null
+    },
+    {
+      "id": 2964,
+      "name": "Secondary / Matriculation  (10th)",
+      "slug": "secondary-matriculation-10th-2964",
+      "code": "NCSA-2964",
+      "source_id": 2964,
+      "categories": [
+        "bosse"
+      ],
+      "duration": "1 Year",
+      "eligibility": "Anyone above age 16",
+      "price_inr": 24000.0,
+      "price_usd": null
+    },
+    {
+      "id": 5008,
+      "name": "Certificate in Electrical Technician (CET)",
+      "slug": "certificate-in-electrical-technician-cet-5008",
+      "code": "NCSA-5008",
+      "source_id": 5008,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5009,
+      "name": "Certificate in Plumbing Technology (CPT)",
+      "slug": "certificate-in-plumbing-technology-cpt-5009",
+      "code": "NCSA-5009",
+      "source_id": 5009,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5010,
+      "name": "Certificate in Air Conditioner & Refrigeration Technician (CACRT)",
+      "slug": "certificate-in-air-conditioner-refrigeration-technician-cacrt-5010",
+      "code": "NCSA-5010",
+      "source_id": 5010,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5011,
+      "name": "Certificate in Plumbing Technician (CPT)",
+      "slug": "certificate-in-plumbing-technician-cpt-5011",
+      "code": "NCSA-5011",
+      "source_id": 5011,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5012,
+      "name": "Certificate in Fitter Technician (CFT)",
+      "slug": "certificate-in-fitter-technician-cft-5012",
+      "code": "NCSA-5012",
+      "source_id": 5012,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5013,
+      "name": "Certificate in Motor & Fan Winding Technician (CMFWT)",
+      "slug": "certificate-in-motor-fan-winding-technician-cmfwt-5013",
+      "code": "NCSA-5013",
+      "source_id": 5013,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/3 MONTH/1 MONTH",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 5014,
+      "name": "Certificate in Field Technician - Air Conditioner (CFT - AC)",
+      "slug": "certificate-in-field-technician-air-conditioner-cft-ac-5014",
+      "code": "NCSA-5014",
+      "source_id": 5014,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTHS / 270 hours",
+      "eligibility": "10TH PASS",
+      "price_inr": 20000.0,
+      "price_usd": 520.0
+    },
+    {
+      "id": 7024,
+      "name": "Diploma in Nanny Care and Housekeeping Management(DNCHM)",
+      "slug": "diploma-in-nanny-care-and-housekeeping-management-dnchm-7024",
+      "code": "NCSA-7024",
+      "source_id": 7024,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 22000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 7026,
+      "name": "Certificate in SOAP Making",
+      "slug": "certificate-in-soap-making-7026",
+      "code": "NCSA-7026",
+      "source_id": 7026,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 7029,
+      "name": "Diploma in Excavator Operator",
+      "slug": "diploma-in-excavator-operator-7029",
+      "code": "NCSA-7029",
+      "source_id": 7029,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 7030,
+      "name": "Certificate in Excavator Operator",
+      "slug": "certificate-in-excavator-operator-7030",
+      "code": "NCSA-7030",
+      "source_id": 7030,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTH/270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 10000.0,
+      "price_usd": 180.0
+    },
+    {
+      "id": 7037,
+      "name": "Diploma In Sanitary Health Inspector (DSHI)",
+      "slug": "diploma-in-sanitary-health-inspector-dshi-7037",
+      "code": "NCSA-7037",
+      "source_id": 7037,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "1 Year/540 hours",
+      "eligibility": "10+2 With Science",
+      "price_inr": 25000.0,
+      "price_usd": 560.0
+    },
+    {
+      "id": 7038,
+      "name": "Diploma in Printing Technology (DPT)",
+      "slug": "diploma-in-printing-technology-dpt-7038",
+      "code": "NCSA-7038",
+      "source_id": 7038,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "1 YEAR/540 HOURS",
+      "eligibility": "ALL LEVELS",
+      "price_inr": 15000.0,
+      "price_usd": 270.0
+    },
+    {
+      "id": 8055,
+      "name": "Advanced Diploma in Fine Arts (ADFA)",
+      "slug": "advanced-diploma-in-fine-arts-adfa-8055",
+      "code": "NCSA-8055",
+      "source_id": 8055,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "1 Year/600 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 15000.0,
+      "price_usd": 330.0
+    },
+    {
+      "id": 8054,
+      "name": "Diploma In Painting And Decoration(DPD)",
+      "slug": "diploma-in-painting-and-decoration-dpd-8054",
+      "code": "NCSA-8054",
+      "source_id": 8054,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "2 Year/1200 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 20000.0,
+      "price_usd": 480.0
+    },
+    {
+      "id": 9059,
+      "name": "Certificate in Field Technician - Kitchen Appliances (CFT-KP)",
+      "slug": "certificate-in-field-technician-kitchen-appliances-cft-kp-9059",
+      "code": "NCSA-9059",
+      "source_id": 9059,
+      "categories": [
+        "short-term-skills"
+      ],
+      "duration": "6 MONTHS / 270 hours",
+      "eligibility": "10TH PASS/2-10 Year Experience in Relevant Field",
+      "price_inr": 12000.0,
+      "price_usd": 210.0
+    }
+  ],
+  "provenance": {
+    "reviewed": "2026-11-02",
+    "source": "https://nctaindia.in",
+    "scope": "Factual names, category membership, duration, eligibility and published prices. Descriptions and visual assets are original/replacement content; accreditation claims are not imported."
+  }
+}

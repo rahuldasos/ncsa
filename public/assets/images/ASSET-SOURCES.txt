@@ -1,0 +1,11 @@
+NCSA logo.svg and favicon.svg: original project vector artwork.
+Replacement editorial education photographs downloaded from Unsplash image CDN on 2026-11-02. Source photo identifiers:
+hero: photo-1503676260728-1c00da094a0b
+students: photo-1523240795612-9a054b0db644
+study: photo-1522202176988-66273c2fd55f
+classroom: photo-1516321318423-f06f85e504b3
+team: photo-1519389950473-47ba0277781c
+workshop: photo-1552664730-d307ca884978
+healthcare: photo-1576091160399-112ba8d25d1d
+yoga: photo-1545205597-3d9d02c29597
+No competitor logos, photographs, staff identities, affiliations or banking details are used.

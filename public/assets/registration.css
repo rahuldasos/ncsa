@@ -1,0 +1,77 @@
+.admission-page {
+    background: #f5f8fb;
+}
+
+.admission-page .admission-hero {
+    padding-block: 22px 26px;
+    background: linear-gradient(110deg, #e8f2fa, #eef7f3 65%, #fbf4e6);
+}
+
+.admission-hero .breadcrumb { margin-bottom: 12px; }
+.admission-intro { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; }
+.admission-intro h1 { margin: 4px 0 6px; }
+.admission-intro p { margin: 0; max-width: 680px; }
+.admission-signin { color: var(--navy); font-size: 14px; padding: 6px 12px; border: 1px solid #b9ccd5; border-radius: 6px; background: #ffffffb3; }
+.admission-signin:hover { text-decoration: underline; }
+
+.admission-content { padding-block: 18px 36px; }
+.admission-required { margin: 0 0 9px; font-size: 14px; }
+.admission-form { display: grid; gap: 12px; }
+.admission-panel { min-width: 0; border: 1px solid #d5e0ea; border-radius: 9px; background: #fff; }
+.admission-panel-heading { padding: 8px 16px; border-bottom: 1px solid #d5e0ea; border-radius: 8px 8px 0 0; background: #eaf2fb; }
+.admission-panel:nth-of-type(2) .admission-panel-heading { background: #e8f5f0; }
+.admission-panel:nth-of-type(3) .admission-panel-heading { background: #faf2e2; }
+.admission-panel-heading h2 { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--navy); font-size: 17px; line-height: 1.4; }
+.admission-panel-heading h2 span { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 6px; color: #fff; background: #345b80; font-size: 12px; }
+.admission-panel:nth-of-type(2) h2 span { background: #317060; }
+.admission-panel:nth-of-type(3) h2 span { background: #805722; }
+.admission-panel-body { padding: 12px 16px 14px; }
+.admission-form .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+.admission-form .form-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.admission-form .full { grid-column: 1 / -1; }
+.admission-form .form-group { min-width: 0; margin: 0; }
+.admission-form label { display: block; margin: 0 0 4px; color: #000; font-size: 14px; font-weight: 650; line-height: 1.35; }
+.admission-form .section-caption { margin: 0 0 9px; }
+.admission-form small, .admission-form .section-caption, .admission-form .text-small { color: #526174; font-size: 13px; line-height: 1.45; }
+.admission-form small { display: block; margin-top: 3px; }
+
+.admission-form input:not([type="hidden"], [type="checkbox"], .ts-control input),
+.admission-form textarea,
+.admission-form select,
+.admission-form .searchable-select.ts-wrapper .ts-control {
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    padding: 6px 10px;
+    border: 1px solid #aebfce;
+    border-radius: 5px;
+    background: #fff;
+    color: #23384b;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.admission-form .searchable-select.ts-wrapper .ts-control { padding-right: 31px; }
+.admission-form input[readonly] { background: #f1f5f9; }
+.admission-form textarea { display: block; min-height: 58px; resize: vertical; }
+.admission-form input[type="file"] { max-width: 100%; padding: 4px; }
+.admission-form input::file-selector-button { border: 0; border-radius: 3px; padding: 5px 8px; margin-right: 7px; background: #eaf2fb; color: #173755; font: inherit; cursor: pointer; }
+.admission-form :is(input, textarea, select):not(.ts-control input):focus-visible { outline: 2px solid #28769d; outline-offset: 1px; }
+.admission-form .check-line { display: flex; align-items: flex-start; gap: 8px; font-weight: 400; line-height: 1.5; }
+.admission-form .check-line input { flex: none; width: 17px; height: 17px; margin: 2px 0 0; accent-color: var(--navy); }
+.admission-form .check-line a { color: var(--navy); text-decoration: underline; }
+.admission-form .form-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.admission-form .form-actions .button { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+.admission-form .text-small { margin: 8px 0 0; }
+
+@media (max-width: 850px) {
+    .admission-form .form-grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 580px) {
+    .admission-panel-heading, .admission-panel-body { padding-inline: 12px; }
+    .admission-form .form-grid, .admission-form .form-grid.three { grid-template-columns: 1fr; }
+    .admission-form :is(input:not([type="hidden"], [type="checkbox"], .ts-control input), textarea, select),
+    .admission-form .searchable-select.ts-wrapper .ts-control { min-height: 44px; font-size: 16px; }
+}

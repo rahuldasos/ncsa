@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "build": "node tools/build-assets.mjs"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.0.0",
+    "@tiptap/extension-image": "^3.0.0",
+    "@tiptap/extension-link": "^3.0.0",
+    "@tiptap/extension-table": "^3.0.0",
+    "@tiptap/starter-kit": "^3.0.0",
+    "chart.js": "^4.4.0",
+    "esbuild": "^0.25.0",
+    "flag-icons": "^7.6.0",
+    "katex": "^0.19.1",
+    "libphonenumber-js": "^1.13.15",
+    "tom-select": "^2.6.2"
+  },
+  "private": true
+}

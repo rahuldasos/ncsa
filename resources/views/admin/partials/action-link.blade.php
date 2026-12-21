@@ -1,0 +1,1 @@
+<a href="{{ $actionUrl }}" class="list-action list-action-{{ $actionIcon }}" title="{{ $actionLabel }}" aria-label="{{ $actionLabel }}">@include('admin.partials.action-icon',['icon'=>$actionIcon])</a>

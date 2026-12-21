@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@page{margin:24px}body{font-family:DejaVu Sans,sans-serif;color:#0b2347;font-size:12px}.outer{border:7px solid #0b2347;padding:8px}.inner{border:2px solid #c5994a;padding:25px 35px;min-height:465px;text-align:center}.brand{font-weight:bold;font-size:25px;letter-spacing:5px}.company{font-weight:bold;font-size:21px;margin:4px 0}.tag{font-size:8px;letter-spacing:2px;color:#718096}.certificate{font-size:38px;letter-spacing:6px;color:#c5994a;margin:20px 0 0}.sub{font-size:11px;letter-spacing:4px;margin:2px 0 18px}.intro{color:#718096;font-size:12px}.name{font-size:26px;font-weight:bold;border-bottom:1px solid #d9e1e7;display:inline-block;padding:5px 40px 10px;margin:0 0 13px}.description{font-size:12px;line-height:1.8;margin:0}.course{font-size:19px;font-weight:bold;margin:8px 0}.meta{font-size:9px;color:#718096}.bottom{width:100%;margin-top:25px}.bottom td{width:33%;text-align:center;vertical-align:bottom}.qr{width:65px}.serial{font-size:7px;color:#718096}.signatory{font-size:10px;font-weight:bold}.footer{font-size:8px;color:#718096;margin-top:15px}</style>
+@if($provisional ?? false)
+    <style>
+        @page { margin: 40pt 48pt; }
+        body { margin: 0; }
+        .outer, .inner { border: 0; padding: 0; min-height: 0; }
+        .inner { padding-top: 16px; }
+        .certificate { margin-top: 36px; }
+        .sub { margin-bottom: 28px; }
+        .name { max-width: 90%; }
+        .certificate, .name, .description, .course { word-wrap: break-word; }
+        .bottom { margin-top: 42px; page-break-inside: avoid; }
+        .footer { margin-top: 22px; }
+    </style>
+@endif
+</head><body><div class="outer"><div class="inner">@if(!empty($data['logo']))<img src="{{ $data['logo'] }}" style="max-width:180px;max-height:45px">@else<div class="brand">NCSA</div>@endif<div class="company">{{ $data['company_name'] }}</div><div class="tag">LEARNING WITH PURPOSE. SKILLS FOR THE FUTURE.</div><div class="certificate">{{ $data['certificate_title'] ?? 'CERTIFICATE' }}</div><div class="sub">OF COURSE COMPLETION</div><p class="intro">This is to certify that</p><div class="name">{{ $data['student_name'] }}</div><p class="description">{{ $data['certificate_text'] ?? 'has successfully completed the prescribed learning and passed all subject examinations in' }}</p><div class="course">{{ $data['course_name'] }}</div><p class="meta">Course code: {{ $data['course_code'] }} &nbsp; | &nbsp; Duration: {{ $data['duration'] }}<br>Registration number: {{ $data['registration_number'] }}</p><table class="bottom"><tr><td style="text-align:left"><strong>{{ $document->issued_at->format('d F Y') }}</strong><br><span class="serial">DATE OF ISSUE</span></td><td><img class="qr" src="{{ $qr }}">@if(!empty($data['seal'])) <img src="{{ $data['seal'] }}" style="max-height:65px;max-width:80px">@endif<br><span class="serial">VERIFY AUTHENTICITY</span></td><td>@if(!empty($data['signature']))<img src="{{ $data['signature'] }}" style="max-width:130px;max-height:45px"><br>@endif<span class="signatory">{{ $data['signatory'] }}</span><br><span class="serial">AUTHORIZED SIGNATORY</span></td></tr></table><div class="footer">{{ $document->serial }}</div></div></div></body></html>
