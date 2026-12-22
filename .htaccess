@@ -1,10 +1,14 @@
 Options -Indexes -MultiViews
+<IfModule !mod_rewrite.c>
+Require all denied
+</IfModule>
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteRule ^(?:app|bootstrap|config|database|resources|routes|storage|tests|tools|vendor|node_modules|\.composer-local)(?:/|$) - [F,L,NC]
 RewriteRule (^|/)\. - [F,L]
 RewriteRule ^(?:artisan|composer\.(?:json|lock)|package(?:-lock)?\.json|phpunit\.xml|IMPLEMENTATION\.md|README\.md|webpack\.mix\.js)$ - [F,L,NC]
 RewriteRule ^index\.php$ - [L]
+RewriteRule ^(?:public/)?(?:assets|build)/.*\.(?:php[0-9]*|phtml|phar)(?:[./]|$) - [F,L,NC]
 RewriteRule ^public/(?:assets|build)/ - [L]
 RewriteRule ^public/ - [F,L]
 RewriteRule ^(?:assets|build)/(.*)$ public/$0 [L]

@@ -5,6 +5,15 @@
 
     RewriteEngine On
 
+    # Nested rewrite rules replace parent rules, so protect public paths here too.
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(?:assets|build)/.*\.(?:php[0-9]*|phtml|phar)(?:[./]|$) - [F,L,NC]
+
+    # Avoid a second front-controller URL on hosts using the root entry point.
+    # A normal public-only document root still serves /index.php as usual.
+    RewriteCond %{THE_REQUEST} \s/+[^\s?]*public/index\.php(?:[/?\s]) [NC]
+    RewriteRule ^index\.php$ - [F,L]
+
     # Handle Authorization Header
     RewriteCond %{HTTP:Authorization} .
     RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]

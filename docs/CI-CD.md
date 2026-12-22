@@ -13,7 +13,7 @@ For the supplied `/home2/uccgedlh/public_html` hosting path, follow the [server 
 
 ## One-time live-server preparation
 
-Use a Linux SSH server and a permanent, already-installed production checkout on branch `main` (for example `/var/www/ncsa`). Set the domain document root to that checkout's `public/`, configure HTTPS, production `.env`, database, permissions and scheduler as described in the README. Initialize the database only when first installing an empty database; deployment never initializes or seeds it.
+Use a Linux SSH server and a permanent, already-installed production checkout on branch `main` (for example `/var/www/ncsa`). Where available, serve that checkout's `public/` directory. For hosting locked to `/home2/uccgedlh/public_html`, keep the checkout at that root and use the repository's existing root `index.php` and `.htaccess`; follow the cPanel guide's HTTP checks to confirm that application internals are blocked. Configure HTTPS, production `.env`, database, permissions and scheduler as described in the README. Initialize the database only when first installing an empty database; deployment never initializes or seeds it.
 
 The deployment user needs writable application code, `storage/`, `bootstrap/cache/`, and `public/assets/uploads/`; Git read access to this repository; and these commands on PATH: `bash`, `php`, `composer`, `git`, `mysqldump`, `tar`, `gzip`, `flock`, `curl`, `realpath`, `sha256sum`. PHP CLI must have the same required extensions as the application. The database user must be able to dump the application database and run reviewed migrations. SSH deployment uses no sudo and no database credentials from GitHub.
 

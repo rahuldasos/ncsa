@@ -31,6 +31,8 @@ For the supplied XAMPP subdirectory setup:
 
 Set `APP_URL` and `SESSION_PATH` for the actual deployment path. Production web-server configuration must prevent direct access to application internals and private storage.
 
+Hosting locked to `public_html` can use the included root `index.php` and `.htaccess` without changing the domain root. Keep the `public/` directory in place, enable Apache/LiteSpeed rewrite and `.htaccess` support, and verify the private-file checks in the [cPanel setup guide](docs/CPANEL-SETUP.md) before launch.
+
 ## Configuration and content
 
 Manage branding, public content, courses, subjects, questions, staff permissions, mail, and payment settings through the administration panel. Configure your own SMTP and Razorpay credentials before enabling email delivery or online payments. The catalogue seed contains initial course information and explicitly marked demonstration learning material; review curricula and admission settings before accepting students.
