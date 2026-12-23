@@ -30,6 +30,7 @@
 @if($heroSlide && $key==='title')<small>Describe the banner or its destination for visitors using screen readers.</small>@endif
 @if($heroSlide && $key==='data.link')<small>Enter a site path like /courses or a full HTTPS URL.</small>@endif
 @if($heroSlide && $key==='sort_order')<small>Lower numbers appear first.</small>@endif
+@if($d['key']==='pages' && $key==='slug')<small>Use a short name such as our-trust. @if($record->exists)Page URL: {{ url(\App\Support\PageUrls::path($record->slug)) }}@endif</small>@endif
 @error($key)<small class="field-error">{{ $message }}</small>@enderror</div>
 @endforeach
 </div></section>

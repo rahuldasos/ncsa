@@ -41,17 +41,18 @@ class SeoKeywordsTest extends TestCase
         if($resource==='courses')$payload['category_id']=Category::create(['name'=>'Courses','slug'=>'courses'])->id;
         $payload+=['slug'=>'seo-keywords','is_published'=>true,'seo'=>['title'=>'SEO title','description'=>'SEO description','keywords'=>' skill training, , Online learning, SKILL TRAINING, & "courses" , ']];
         $expected='skill training, Online learning, & "courses"';
+        $publicUrl=$resource==='pages'?'/seo-keywords':'/'.$publicPath.'/seo-keywords';
 
         $this->get('/admin/'.$resource.'/create')->assertOk()->assertSee('name="seo[keywords]"',false);
         $this->post('/admin/'.$resource,$payload)->assertSessionHasNoErrors()->assertRedirect();
         $record=$model::where('slug','seo-keywords')->firstOrFail();
         $this->assertSame($expected,$record->seo['keywords']);
         $this->get('/admin/'.$resource.'/'.$record->id.'/edit')->assertOk()->assertSee(e($expected),false);
-        $this->get('/'.$publicPath.'/seo-keywords')->assertOk()->assertSee('<meta name="keywords" content="'.e($expected).'">',false);
+        $this->get($publicUrl)->assertOk()->assertSee('<meta name="keywords" content="'.e($expected).'">',false);
 
         $payload['seo']['keywords']='updated phrase, course skills';
         $this->patch('/admin/'.$resource.'/'.$record->id,$payload)->assertSessionHasNoErrors()->assertRedirect();
-        $this->get('/'.$publicPath.'/seo-keywords')->assertOk()->assertSee('<meta name="keywords" content="updated phrase, course skills">',false)->assertDontSee('<meta name="keywords" content="'.e($expected).'">',false);
+        $this->get($publicUrl)->assertOk()->assertSee('<meta name="keywords" content="updated phrase, course skills">',false)->assertDontSee('<meta name="keywords" content="'.e($expected).'">',false);
     }
 
     public function test_default_keywords_save_and_apply_only_when_page_keywords_are_empty(): void
@@ -62,12 +63,12 @@ class SeoKeywordsTest extends TestCase
         $this->get('/')->assertOk()->assertSee('<meta name="keywords" content="academy skills, online courses">',false);
 
         $page=ContentEntry::create(['type'=>'page','title'=>'Keywords','slug'=>'keywords','status'=>'published','seo'=>['keywords'=>'page phrase']]);
-        $this->get('/pages/keywords')->assertOk()->assertSee('<meta name="keywords" content="page phrase">',false)->assertDontSee('<meta name="keywords" content="academy skills, online courses">',false);
+        $this->get('/keywords')->assertOk()->assertSee('<meta name="keywords" content="page phrase">',false)->assertDontSee('<meta name="keywords" content="academy skills, online courses">',false);
         $this->patch('/admin/pages/'.$page->id,['title'=>'Keywords','slug'=>'keywords','status'=>'published','seo'=>['keywords'=>' , , ']])->assertSessionHasNoErrors()->assertRedirect();
-        $this->get('/pages/keywords')->assertOk()->assertSee('<meta name="keywords" content="academy skills, online courses">',false);
+        $this->get('/keywords')->assertOk()->assertSee('<meta name="keywords" content="academy skills, online courses">',false);
 
         $this->patch('/admin/settings/seo',['seo_keywords'=>''])->assertSessionHasNoErrors()->assertRedirect();
-        $this->get('/pages/keywords')->assertOk()->assertDontSee('<meta name="keywords"',false);
+        $this->get('/keywords')->assertOk()->assertDontSee('<meta name="keywords"',false);
     }
 
     public function test_keyword_inputs_reject_arrays_and_excessive_length(): void

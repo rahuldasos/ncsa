@@ -287,6 +287,12 @@ class AdminController extends Controller
         }
         if (in_array($d['key'], ['courses','subjects','pages'])) $rules['content_mode'] = ['sometimes','required',Rule::in(['visual','html'])];
         $valid=$r->validate($rules);
+        if ($d['key'] === 'pages') {
+            $pageSlug = ($valid['slug'] ?? null) ?: Str::slug($valid['title']);
+            if ($pageSlug === '' || (($pageSlug !== $record->slug || !$record->exists) && \App\Support\PageUrls::isReserved($pageSlug))) {
+                throw \Illuminate\Validation\ValidationException::withMessages(['slug'=>'This URL is reserved for the website. Choose another page slug.']);
+            }
+        }
         if(in_array($d['key'],['students','users'])){
             if($editing&&$record->id===auth()->id()&&!$r->boolean('is_active'))return back()->withErrors(['is_active'=>'You cannot deactivate your own account.'])->withInput();
             if($d['key']==='users'&&$r->has('roles_present'))$this->allow('roles.edit');
@@ -338,8 +344,19 @@ class AdminController extends Controller
             }
             $record->save();
             if($d['key']==='courses'&&$editing&&isset($before['category_id'])&&(int)$before['category_id']!==(int)$record->category_id)$record->categories()->sync([$record->category_id]);
-            if($editing&&!empty($before['slug'])&&isset($d['fields']['slug'])&&$before['slug']!==$record->slug){
-                $prefix=['courses'=>'courses/','course-categories'=>'course-categories/','pages'=>'pages/','notices'=>'notices/','jobs'=>'jobs/','gallery-albums'=>'gallery/'][$d['key']]??null;
+            if ($d['key'] === 'pages') {
+                $redirects = Settings::get('public_slug_redirects', []);
+                $previousRedirects = $redirects;
+                $newPath = \App\Support\PageUrls::path($record->slug);
+                unset($redirects[$newPath], $redirects['pages/'.$record->slug]);
+                if ($editing && !empty($before['slug']) && $before['slug'] !== $record->slug) {
+                    $oldPaths = [\App\Support\PageUrls::path($before['slug']), 'pages/'.$before['slug']];
+                    foreach ($redirects as $from => $to) if (in_array(ltrim($to, '/'), $oldPaths, true)) $redirects[$from] = $newPath;
+                    foreach ($oldPaths as $oldPath) $redirects[$oldPath] = $newPath;
+                }
+                if ($redirects !== $previousRedirects) Settings::set('public_slug_redirects', $redirects);
+            } elseif($editing&&!empty($before['slug'])&&isset($d['fields']['slug'])&&$before['slug']!==$record->slug){
+                $prefix=['courses'=>'courses/','course-categories'=>'course-categories/','notices'=>'notices/','jobs'=>'jobs/','gallery-albums'=>'gallery/'][$d['key']]??null;
                 if($prefix){$oldPath=$prefix.$before['slug'];$newPath=$prefix.$record->slug;$redirects=Settings::get('public_slug_redirects',[]);unset($redirects[$newPath]);foreach($redirects as$from=>$to)if($to===$oldPath)$redirects[$from]=$newPath;$redirects[$oldPath]=$newPath;Settings::set('public_slug_redirects',$redirects);}
             }
             if($d['key']==='users'&&$r->has('roles_present')){
