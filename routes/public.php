@@ -9,11 +9,11 @@ Route::get('/courses/{course}/html-content', [PublicController::class, 'courseHt
 Route::get('/courses/{slug}', [PublicController::class, 'course'])->name('public.course');
 Route::get('/course-categories', [PublicController::class, 'categories'])->name('public.categories');
 Route::get('/course-categories/{slug}', [PublicController::class, 'courses'])->name('public.category');
-foreach (\App\Support\PageUrls::BUILT_IN_SLUGS as $pageSlug) {
+foreach (['about-us','mission-vision','recognition','facilities','international-student-support','privacy-policy','terms-and-conditions','refund-policy','shipping-policy'] as $pageSlug) {
     Route::get('/'.$pageSlug, [PublicController::class, 'page'])->defaults('page_slug', $pageSlug)->name('public.page.'.$pageSlug);
 }
 Route::get('/pages/{page}/html-content', [PublicController::class, 'pageHtml'])->whereNumber('page')->name('public.page.html');
-Route::get('/pages/{slug}', [PublicController::class, 'page'])->name('public.page.legacy');
+Route::get('/pages/{slug}', [PublicController::class, 'page'])->name('public.page');
 foreach (['notices'=>'notice','jobs'=>'job','gallery'=>'gallery','team'=>'team','faculty'=>'faculty','faqs'=>'faq','downloads'=>'download'] as $path=>$type) {
     Route::get('/'.$path, [PublicController::class, 'entries'])->defaults('type', $type)->name('public.'.$path);
     if (in_array($type, ['notice','job','gallery'])) Route::get('/'.$path.'/{slug}', [PublicController::class, 'entry'])->defaults('type', $type)->name('public.'.$type.'.show');
@@ -27,6 +27,3 @@ Route::get('/sample-{type}', [PublicController::class, 'sample'])->where('type',
 Route::get('/downloads/files/{entry}', [PublicController::class, 'resourceDownload'])->name('public.download.file');
 Route::get('/sitemap.xml', [PublicController::class, 'sitemap'])->name('public.sitemap');
 Route::get('/robots.txt', [PublicController::class, 'robots'])->name('public.robots');
-// Keep custom pages last so application routes retain priority.
-Route::get('/{slug}', [PublicController::class, 'page'])
-    ->where('slug', '[a-z0-9]+(?:-[a-z0-9]+)*')->name('public.page');

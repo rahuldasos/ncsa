@@ -37,8 +37,6 @@ Hosting locked to `public_html` can use the included root `index.php` and `.htac
 
 Manage branding, public content, courses, subjects, questions, staff permissions, mail, and payment settings through the administration panel. Configure your own SMTP and Razorpay credentials before enabling email delivery or online payments. The catalogue seed contains initial course information and explicitly marked demonstration learning material; review curricula and admission settings before accepting students.
 
-Published custom pages use root URLs such as `/our-trust`. Previous `/pages/our-trust` links redirect permanently to the canonical root URL. Page slug changes preserve both URL forms, and the sitemap lists canonical URLs. Application paths such as `/login` and `/student` are reserved; pre-existing pages with reserved slugs remain available under `/pages/`.
-
 Run `php artisan schedule:run` from a scheduler every minute to process scheduled work, including queued email delivery.
 
 ## Automated CI/CD

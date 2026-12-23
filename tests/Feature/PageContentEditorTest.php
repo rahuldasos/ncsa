@@ -53,8 +53,9 @@ class PageContentEditorTest extends TestCase
         $this->assertSame('html',$this->page->fresh()->content_mode);
         $this->get('/admin/pages/'.$this->page->id.'/edit')->assertOk()->assertSee('value="html"',false);
         $this->get('/admin/pages/'.$this->page->id)->assertOk()->assertSee('data-course-html-frame',false)->assertDontSee('<style>body{background:#123456}',false);
-        $this->get('/about-us')->assertOk()->assertSee('data-course-html-frame',false)->assertDontSee('<style>body{background:#123456}',false);
-        $this->get('/pages/about-us')->assertStatus(301)->assertRedirect('/about-us');
+        foreach(['/about-us','/pages/about-us'] as $url){
+            $this->get($url)->assertOk()->assertSee('data-course-html-frame',false)->assertDontSee('<style>body{background:#123456}',false);
+        }
         $response=$this->get('/pages/'.$this->page->id.'/html-content')->assertOk()->assertSee('<style>body{background:#123456}',false)->assertSee('<script>console.log',false);
         $this->assertStringContainsString('sandbox allow-scripts',$response->headers->get('Content-Security-Policy'));
         // Older clients that omit the mode keep the saved HTML mode.

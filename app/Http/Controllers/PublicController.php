@@ -20,10 +20,7 @@ class PublicController extends Controller
                 $redirects = setting('public_slug_redirects', []);
                 $path = trim($request->path(), '/');
                 $target = is_array($redirects) ? ($redirects[$path] ?? $redirects['/'.$path] ?? null) : null;
-                if (is_string($target) && $target !== '' && !preg_match('~^(?:[a-z]+:)?//~i', $target)) {
-                    $target = \App\Support\PageUrls::normalizePath($target);
-                    if (trim($target, '/') !== $path) return redirect(url(ltrim($target, '/')), 301);
-                }
+                if (is_string($target) && $target !== '' && trim($target, '/') !== $path && !preg_match('~^(?:[a-z]+:)?//~i', $target)) return redirect(url(ltrim($target, '/')), 301);
             }
             return $next($request);
         });
@@ -124,11 +121,6 @@ class PublicController extends Controller
     {
         $slug = $slug ?? $request->route('page_slug') ?? trim($request->path(), '/');
         $page = ContentEntry::where('type', 'page')->where('slug', $slug)->where('status', 'published')->firstOrFail();
-        $path = \App\Support\PageUrls::path($page->slug);
-        if ($request->routeIs('public.page.legacy') && $path !== trim($request->path(), '/')) {
-            $query = $request->getQueryString();
-            return redirect(url($path).($query ? '?'.$query : ''), 301);
-        }
         return view('public.page', ['page' => $page, 'seo' => $page->seo ?? []]);
     }
 
@@ -264,8 +256,9 @@ class PublicController extends Controller
         foreach (Course::where('is_published', true)->get(['slug']) as $course) $urls[] = url('courses/'.$course->slug);
         foreach (Category::where('is_published', true)->get(['slug']) as $category) $urls[] = url('course-categories/'.$category->slug);
         foreach (ContentEntry::where('status', 'published')->whereIn('type', ['page', 'notice', 'job', 'gallery'])->get(['type', 'slug']) as $entry) {
-            $prefixes = ['notice' => 'notices/', 'job' => 'jobs/', 'gallery' => 'gallery/'];
-            $urls[] = url($entry->type === 'page' ? \App\Support\PageUrls::path($entry->slug) : $prefixes[$entry->type].$entry->slug);
+            $prefixes = ['page' => 'pages/', 'notice' => 'notices/', 'job' => 'jobs/', 'gallery' => 'gallery/'];
+            $reserved = ['about-us','mission-vision','recognition','facilities','international-student-support','privacy-policy','terms-and-conditions','refund-policy','shipping-policy'];
+            $urls[] = url(($entry->type === 'page' && in_array($entry->slug, $reserved) ? '' : $prefixes[$entry->type]).$entry->slug);
         }
         $xml = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
         foreach (array_unique($urls) as $url) $xml .= '<url><loc>'.htmlspecialchars($url, ENT_XML1).'</loc></url>';
